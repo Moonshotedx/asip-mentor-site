@@ -57,26 +57,7 @@
     "sponsor": "Dream a Dream.\n\nThe programme team will put you in touch and set up the first conversation.",
     "skillsAndBranches": "- **Branch** — CS, IT. Some room for design-minded students from any branch.\n- **Technical skills** — Data collection and cleaning, search and ranking, retrieval over documents, multilingual interfaces, low-bandwidth front-end work.\n- **Other skills** — User interviews, writing plainly for a reader who is not you, judging a source’s reliability."
    },
-   "solutions": [
-    {
-     "n": 1,
-     "team": "Tech Titans",
-     "title": "One verified opportunity platform with an eligibility checker and facilitator mode",
-     "summary": "A mobile-friendly website in Kannada and English that gathers verified official links for scholarships, jobs and courses, each showing the source, deadline, required documents and a last-checked date with a named reviewer. A short questionnaire gives a cautious 'may be eligible / needs a facilitator' result and one next step. Facilitators use the same tool with students and print low-data summaries. The team would pilot a small listing first, based on ten student interviews."
-    },
-    {
-     "n": 2,
-     "team": "TechMinds",
-     "title": "Verified Opportunity Finder, built first, with an eligibility assistant and offline mode",
-     "summary": "A catalogue of scholarships, jobs and skill courses taken only from official pages. Each record shows plain-language eligibility, documents, deadline, source and who verified it. A second person checks every record, and records auto-expire or are flagged when not re-verified. Filters by type, qualification and deadline, in Kannada and simple English. A guidance assistant (short questionnaire) and an offline app come later; both depend on the verified records. Proposed free for youth, funded through Dream a Dream or CSR."
-    },
-    {
-     "n": 3,
-     "team": "INVICTA",
-     "title": "Offline-first PWA rule engine that gives a 'Next Step Card'",
-     "summary": "An offline progressive web app with local SQLite and a deterministic rules engine. Facilitators or youth enter age and qualification and receive a 'Next Step Card', or a 'Bridge Pathway' when ineligible, with no personal data leaving the device. It starts with the top 25 regional schemes and internships, in Kannada and English. Placement-cell volunteers feed a weekly verified WhatsApp/print digest; senior-student 'Application Buddy' sessions help with applications. They would test it on a ₹7,000 Android phone with Wi-Fi off."
-    }
-   ]
+   "solutionBrief": "The proposed solution is a child-centric digital platform that connects children's interests with structured learning pathways, trusted mentors, and relevant opportunities. Children can explore various interest areas such as sports, music, arts, technology, gaming, and coding, and select activities they wish to pursue. Based on their selected interests, the platform provides age-appropriate learning roadmaps, beginner-level skills, practice activities, and suggested steps for further development. It also enables children and their parents or guardians to discover verified mentors, coaches, instructors, clubs, and local programmes suited to their interests, age, eligibility, and affordability. Users can save relevant opportunities, plan their next steps, track their progress, and reflect on their learning experiences over time. The platform includes a curated database of learning resources and opportunities, supported by an accessible and easy-to-navigate interface. It incorporates parental involvement, provider verification, age-appropriate content, and privacy-conscious data handling to create a safe and guided environment for children to explore their interests and pursue meaningful learning opportunities."
   },
   {
    "id": "B02",
@@ -108,20 +89,7 @@
     "sponsor": "Dream a Dream.\n\nThe programme team will put you in touch and set up the first conversation.",
     "skillsAndBranches": "- **Branch** — CS, IT. Strong fit for anyone interested in data science or geospatial work.\n- **Technical skills** — Public data sourcing, geospatial analysis and mapping, estimation from incomplete data, data visualisation, survey design.\n- **Other skills** — Judging source quality, stating uncertainty honestly, documenting a method someone else can repeat."
    },
-   "solutions": [
-    {
-     "n": 1,
-     "team": "NextGen",
-     "title": "Public-data baseline map, place fact-sheet walks and a community board",
-     "summary": "The team maps the 8–10 km area around a centre using only public data: ward-level 15–29 population, UDISE+ school enrolment and OpenStreetMap places. It estimates out-of-school youth as a low–high range, with a source and year for every figure and 'no data' areas greyed out. Staff and young volunteers walk filling a standard fact sheet per place (offer, age, disability access, fee, hours, documents, apprenticeships). A paper noticeboard plus digital master, kept by a local custodian, are checked monthly."
-    },
-    {
-     "n": 2,
-     "team": "VibeTech",
-     "title": "Youth asset map and awareness drive, plus career links and a reusable toolkit",
-     "summary": "The team turns its field-verified map of nearby assets into a printed poster, leaflet and free online map in simple language, shared through schools, colleges and the centre and updated every six months. Next come career-guidance workshops with local employers and colleges that end in internship or training contacts. A step-by-step mapping toolkit (radius, public data, asset rating, youth interviews) lets other Dream a Dream centres repeat the method. Everything is low-cost and starts with the map."
-    }
-   ]
+   "solutionBrief": "Build a working prototype of a Community Asset and Youth Mapping System for Dream a Dream's Thriving Centres: a web platform that lets each centre team understand the young people and resources within about 8 to 10 km of the centre, so they can find young people missing from their programmes and connect them to education, life skills, training, internships and jobs. The platform has four connected parts. First, a centre map: each centre is set up with its location and a 8 to 10 km radius, and the map shows the centre and every mapped resource around it, filtered by type, with the types covering schools, colleges, skill training institutes, companies and small businesses, libraries, NGOs, hospitals, sports facilities and other community organisations, and with each resource carrying a name, location, contact, what it offers young people, and who it serves. Second, a simple field data-collection tool that centre staff and volunteers can use on a phone to add or update resources and to record anonymous, area-level youth information, such as the number of young people by age group and status (in school, in college, dropped out of school or college, at risk of dropping out, working, not in education or employment) for each locality or ward, shown as an overlay on the map. Third, a gap and opportunity view: the platform shows where the area has many young people but few nearby resources, which localities are not reached by the centre's programmes, and which opportunities exist nearby for education, life skills, vocational training, internships and employment, so the centre team can plan outreach and decide where to focus. Fourth, a partnership tracker: a simple list where the team records local institutions and organisations it plans to approach, the opportunity each could offer, and the status of the conversation (identified, contacted, in discussion, partnered), with reminders for follow-up. The prototype should include sign-in for a centre team and an admin, the ability to set up a new centre by choosing a location and radius so the model can be copied by other Thriving Centres, a dashboard summarising the resources found, the youth counts by locality and the gaps, an export of the data for sharing, and seeded example data for one sample centre. It must work on a modest phone with a light interface and tolerate poor connectivity by letting staff save entries and sync them later, and it must be easy to add new resource types and fields. Because the data concerns young people and some are vulnerable, the platform must store only anonymous, aggregated youth information by area and never names, phone numbers, addresses or other details of any individual young person, must use no real personal data in the prototype, and should show youth numbers only where a group is large enough not to identify anyone. Out of scope are tracking or profiling individual young people, automated scoring of who is at risk, payments, and detailed analytics beyond the gap view."
   },
   {
    "id": "B03",
@@ -153,20 +121,7 @@
     "sponsor": "Dream a Dream.\n\nThe programme team will put you in touch and set up the first conversation.",
     "skillsAndBranches": "- **Branch** — CS, IT. Suits students who want product and behaviour work rather than heavy engineering.\n- **Technical skills** — Mobile-first and messaging-based interfaces, lightweight backend, matching logic, privacy-aware data handling.\n- **Other skills** — Behavioural design, running a pilot and measuring it honestly, interviewing, safeguarding awareness."
    },
-   "solutions": [
-    {
-     "n": 1,
-     "team": "Algorithm Army",
-     "title": "Facilitator-run monthly alumni digest, then safeguarded mentoring introductions",
-     "summary": "The pilot starts on a channel Dream a Dream already uses, with no new app. Each month facilitators send alumni a short digest of opportunities, resources and small ways to contribute (answer one question, review a CV, join a Q&A). Next, young people submit a bounded mentoring request, and a facilitator checks consent and safeguarding before any introduction, so contacts are never exposed automatically. A resource shelf comes after that. Success means returning by week 3, not messages sent."
-    },
-    {
-     "n": 2,
-     "team": "ASTRA",
-     "title": "Mentor caseload and mutually agreed action tracker, plus a coordinator attention queue",
-     "summary": "A mobile-friendly dashboard with role-based login. After each meeting, mentor and mentee record a few agreed actions with an owner and due date. The other side acknowledges or renegotiates, reminders stay neutral, and there are no punitive reliability scores. A backend log stores only meeting metadata (date, mode, topic, next contact) and flags fading relationships into a coordinator attention queue, exportable as CSV. They would build the action tracker first and measure the agreed-action completion rate monthly."
-    }
-   ]
+   "solutionBrief": "The proposed solution is a structured alumni and mentoring network built around three key components: a monthly digest, a moderated help request system, and a centralised resource repository. The monthly digest provides alumni with relevant opportunities, useful learning resources, and small, manageable ways to contribute, encouraging them to remain connected with the community. The help request system allows young people to submit specific questions or requests for guidance, such as career advice, CV reviews, or skill development support. Each request is reviewed by a facilitator and approved through a safeguarding process before being shared with relevant alumni or mentors. The resource repository serves as a centralised collection of trusted information, practical advice, frequently asked questions, and previous mentoring responses, allowing young people to access guidance independently. It also incorporates follow-up updates to document the outcomes of mentoring interactions. The solution follows a phased approach, beginning with the monthly digest, followed by the introduction of moderated help requests and the resource repository, while ensuring that communication, data management, and safeguarding remain under the organisation's control. The network is designed to encourage sustained alumni engagement through meaningful interactions and short, flexible mentoring commitments rather than relying solely on an alumni database."
   },
   {
    "id": "B04",
@@ -197,26 +152,7 @@
     "sponsor": "Dream a Dream.\n\nThe programme team will put you in touch and set up the first conversation.",
     "skillsAndBranches": "- **Branch** — Mechanical, and any branch with an interest in design. One of the few problems in this pool with a physical build at its centre.\n- **Technical skills** — Fabrication with basic tools, modular and flat-pack design, material selection and costing, safety assessment, prototyping.\n- **Other skills** — Participatory design, facilitation, writing rules people will actually follow."
    },
-   "solutions": [
-    {
-     "n": 1,
-     "team": "KALKI",
-     "title": "Room Decision Charter first, then 'Make and Mend' and a Room Trial Kit",
-     "summary": "A one-page charter, agreed with staff and young people, sorts room decisions into youth-only, joint and staff-only (safety or legal). Every proposal goes into a shared log, and any staff override is recorded with a reason. Once that works, a supervised group makes or repairs simple movable items from donated materials, and a trial kit lets users test room layouts for two weeks before keeping or undoing them. A four-week test measures proposals, response times, overrides and fairness."
-    },
-    {
-     "n": 2,
-     "team": "Team Nava",
-     "title": "Youth Leadership Committee coordinating maintenance and design teams",
-     "summary": "A Youth Leadership Committee of representatives from different groups meets regularly, collects suggestions, votes on decisions within an agreed scope and records them in a register. Staff approve anything involving safety, major spending or the building. Youth maintenance teams then run weekly checklists on furniture, books and materials and report damage, and young people help redesign parts of the space. The committee comes first and coordinates the rest. Progress is tracked with before-and-after photos, feedback and records of completed improvements."
-    },
-    {
-     "n": 3,
-     "team": "Velociraptors",
-     "title": "Tool-free flat-pack furniture kit with 'Canvas Corners' and youth-written layout rules",
-     "summary": "Slotted light plywood or bamboo stools, tables, benches and screens that interlock by hand, can be carried by two young people and are cut by local carpenters from a shared pattern. Youth switch the room between study, performance and lounge using illustrated layout cards. Youth-written rules make rearranging allowed by default. Free-standing writable panels ('Canvas Corners') let groups claim and rename zones without touching the walls. Grounded in secondary research (YALSA, IFLA); not yet tested with Dream a Dream."
-    }
-   ]
+   "solutionBrief": "Build a working prototype of a Youth Space Digital Dashboard for Dream a Dream's Thriving Centres: a lightweight web platform that helps young people own, manage and shape their centre, so they move from being programme participants to co-creators of a safe, inclusive, youth-owned space. The platform has five connected parts. First, an idea and voice channel: a QR code displayed at the centre opens a simple mobile page where young people can submit ideas, suggest activities, give feedback and vote on proposed changes, with an option to stay anonymous, and with every submission going to a moderation queue so centre staff can check for safety and inclusion before it is shown to others. Second, an idea-to-action tracker: each idea moves through clear stages (suggested, under discussion, approved, in progress, done), shows who is responsible and any comments, and lets young people see how their suggestions are being acted on. Third, a space management board: a calendar of activity schedules and upcoming events, a list of interest-based clubs and peer-learning sessions (art, reading, games, music, conversations), and a rota of rotating responsibilities such as cleanliness and setting up, so young people can take on shared responsibility beyond scheduled programme hours. Fourth, a youth leadership and governance area: a profile for the Youth Leadership Group with representatives from different age groups and backgrounds, a record of monthly youth meetings (agenda, decisions and follow-up actions), a Youth Space Charter that young people and staff write together and display (respect, inclusion, safety, cleanliness, shared responsibility), and a \"Change the Space\" section where young people propose layout changes, display artwork and make the space reflect their interests, with a simple before-and-after record. Fifth, a digital noticeboard view for a centre screen or phone that shows approved suggestions, completed activities, upcoming events and the next monthly meeting, so ideas and progress are visible to everyone. The prototype should include sign-in for centre staff and for youth leaders, a simple no-login entry for young people through the QR page, an admin screen so staff can manage activities, clubs, rotas and the charter without code changes, a dashboard summarising ideas received, votes, completion rate and participation by age group, and seeded example data for one sample centre. It may be built using Google Forms and Google Sheets as the starting point suggested by the NGO, or as a small web app on a database, as long as it delivers the same features. It must work on a modest phone with a light, text-first interface and a poor connection, be easy to copy to other centres, and keep the language layer separate so local languages can be added. Because the users are young people, the platform must collect no personal details beyond a first name or nickname, keep anonymous submissions anonymous, use no real data in the prototype, and ensure staff act as facilitators for moderation, inclusion and safeguarding. Out of scope are payments, social-media-style public sharing, direct messaging between users, and individual tracking or scoring of young people."
   },
   {
    "id": "B05",
@@ -248,26 +184,7 @@
     "sponsor": "Dream a Dream, Thriving Schools programme.\n\nThe programme team will put you in touch and set up the first conversation.",
     "skillsAndBranches": "- **Branch** — Mechanical, and any branch interested in design or sport. Little software content.\n- **Technical skills** — Low-cost product design, fabrication, materials and durability, safety testing, designing for measurement.\n- **Other skills** — Working with teachers and children, observation and measurement, inclusive design, curriculum reading."
    },
-   "solutions": [
-    {
-     "n": 1,
-     "team": "Byte Builders",
-     "title": "Zoned traditional games run by student 'Junior Captains', plus handicap rules for inclusion",
-     "summary": "The dirt courtyard is divided into four zones marked with stones or chalk, each running a traditional game (Lagori, Kunte Bille, Kabaddi). Four older students act as trained Captains who teach and referee while the class rotates. Asymmetric rules balance play: strong players get handicaps; less confident or disabled children get extra lives or head starts, on a Kannada/English rule sheet. Costs nothing; testable within 48 hours. Success: sidelined children moving at least 20 minutes, up from 4."
-    },
-    {
-     "n": 2,
-     "team": "Leftovers",
-     "title": "'Every Child Moves': an inclusive PE kit, illustrated activity cards and a participation check",
-     "summary": "One linked system with three parts. A shared kit of reusable multi-use equipment (markers, hoops, bean bags, ropes in a labelled bag, about ₹6,500 illustrative). Ten illustrated 'PE-in-a-Box' cards giving grade band, setup sketch, 3–5 steps, inclusive variations and safety notes, so an untrained teacher can start quickly. A simple observation sheet compares participation and active movement before and after. Pilot with one teacher and one class, after checking the school's inventory and curriculum."
-    },
-    {
-     "n": 3,
-     "team": "Gen Astra",
-     "title": "Verified equipment inventory, a football/volleyball starter kit and group rotation",
-     "summary": "Grounded in a school field visit that found too little equipment and no proper football court. The team first verifies the school's existing equipment, then trials a modest, affordable football-and-volleyball starter kit. Students are organised into rotating groups so more of them play and fewer wait. A shared playing-area redesign is considered only after measuring the site and getting school approval. Any improvement claims would come from actual school testing, with student feedback questions included."
-    }
-   ]
+   "solutionBrief": "Build a working prototype of a Physical Education Inclusion and Wellbeing Platform for Dream a Dream: a web platform that helps schools make Physical Education (PE) for Grades 1 to 10 more visible, meaningful and inclusive, so that PE supports the physical, mental and emotional well-being of every young person and not only sport and winning. The platform has four connected parts. First, an equity check for schools: a simple tool where a teacher or school records, by gender and grade, who gets access to playgrounds, sports equipment and activity time, and who leads teams and takes part in competitions, then shows the gaps on a dashboard with suggested corrective actions such as rotating the use of the playground, sharing equipment fairly, or giving girls turns as captain. Second, a teacher practice toolkit: a library of age-appropriate PE activities for grade bands (1 to 3, 4 to 6, 7 to 10), each with adaptations for different physical abilities and fitness levels, and a participation-and-effort record that lets teachers recognise effort, improvement and teamwork and not only athletic talent or winning, so no young person is excluded or judged on ability or background. Third, a student voice space: a safe, anonymous way for young people to share what stops them from taking part (for example fear of judgement, lack of equipment, unsafe spaces or discomfort during periods), vote on activities they would like, and help plan sessions, with the anonymous results shown to teachers and school leaders as themes and not as individual names. Fourth, a well-being learning layer: short, age-appropriate, practical modules on nutrition, mental health, menstrual health and physical fitness that teachers can bring into PE classes, with simple reflection questions built into each activity. A school leader and community view should let teachers, school leaders, parents and community members see a school's progress, share active-lifestyle ideas and take part in joint actions such as family activity days. The prototype should include teacher and school-leader sign-in, a simple student entry that needs no personal details, an admin screen to add or edit activities and modules without code changes, a progress dashboard, and seeded example data and at least two complete journeys, such as a \"girls get equal access to the playground and equipment\" journey and a \"a student who avoids PE speaks up and the school responds\" journey, each moving from a problem to an action to a progress check. It must be easy to add new activities, grades and topics later, work on a modest phone with a light, text-first interface in English with the language layer kept separate for local languages, keep all student responses anonymous, use no real student data, treat sensitive topics such as menstrual and mental health with age-appropriate, teacher-guided content, and present itself as educational support and not medical or counselling advice. Out of scope are collecting or storing real student health records, individual fitness testing or ranking of students, advanced AI personalisation, and full-scale content libraries."
   },
   {
    "id": "B06",
@@ -298,26 +215,7 @@
     "sponsor": "Project SparkL.\n\nThe programme team will put you in touch and set up the first conversation.",
     "skillsAndBranches": "- **Branch** — CS, IT.\n- **Technical skills** — Offline-first application design, speech or audio processing for reading assessment, adaptive logic, multilingual and Indic-script interfaces, data privacy.\n- **Other skills** — Working with educators, assessment design, writing for children, understanding a method before automating it."
    },
-   "solutions": [
-    {
-     "n": 1,
-     "team": "The Celestials",
-     "title": "Offline-first progress management app, piloted first as a bilingual paper progress card",
-     "summary": "The team leaves diagnosis to educators and removes manual record-keeping. Solution 1 is a lightweight web or hybrid app for shared low-spec devices: educators enter diagnostic scores, stages and remarks in Kannada or English. Data saves locally (IndexedDB/SQLite) and syncs when a network appears. Solution 2, which comes first, is one standard bilingual paper card per child per year, consolidated by a coordinator at set intervals. This fixes the data schema before hardware is bought."
-    },
-    {
-     "n": 2,
-     "team": "TriDevs",
-     "title": "Student progress record system plus a paper-first card for low-device centres",
-     "summary": "Progress tracking only: educators still assess and set skill grades; the system never calculates or suggests a level. On a shared device, an educator searches by centre, name or UID and enters the grade or stage and a remark for Kannada, English and Maths, four assessments a year. Each child's history follows them across years. Admins get cross-centre views. Attendance and a document 'journey' come later. First step: a bilingual card trialled in one centre for one assessment cycle."
-    },
-    {
-     "n": 3,
-     "team": "Syndicate",
-     "title": "Offline educator-led assessment app on Android, with a Kannada reading-AI experiment kept separate",
-     "summary": "A simple offline Android tool. The educator picks an anonymous learner code, steps through SparkL-approved skill levels in Kannada, English or Maths, and confirms the level the child showed. Results save locally; the app never decides on its own. A subject-wise progress history comes next. Speech-based Kannada reading assistance is only an experiment, compared against educator judgement and dropped if unreliable. Start with a paper prototype; test in airplane mode, with low battery and on shared devices."
-    }
-   ]
+   "solutionBrief": "The proposed solution is a centralised web-based management platform comprising three dedicated portals for student management, educator management, and donor engagement. The student portal allows authorised educators and heads to access student records across six centres, search students by name or unique identification number (UID), and filter records by centre. Each student has an individual dashboard containing personal and academic information, monthly and yearly attendance, subject-wise learning assessments, and progress records across multiple academic years. The platform tracks starting and ending learning levels in Kannada, English, and Mathematics, along with periodic assessment results. A structured feedback system enables educators to record observations on students’ general development, behaviour, memory, language proficiency, comprehension, and conceptual understanding. Additionally, a student journey section maintains a chronological record of photographs, videos, and assessment remarks to document individual learning progress. The educator portal provides exclusive access to authorised heads for monitoring educator profiles, attendance, language proficiency, teaching creativity, quality of documentation, and achievement of learning targets. The platform also includes provision for a dedicated donor portal, with its functionalities to be defined based on the organisation's requirements."
   },
   {
    "id": "B07",
@@ -348,15 +246,7 @@
     "findingYourApproach": "Sixty hours is the constraint that shapes everything. The useful question is not what a technician should know, but what you can honestly teach in sixty hours that gets someone hired.\n\nTalk to a workshop owner before you write a single line of syllabus. Ask what they actually test when somebody walks in looking for work.",
     "sponsor": "Project SparkL, Project Scale Up.\n\nThe programme team will put you in touch and set up the first conversation.",
     "skillsAndBranches": "- **Branch** — Mechanical and Electronics. The strongest Mech and EC problem in this pool.\n- **Technical skills** — Electric and internal combustion powertrains, battery systems, motor controllers, diagnostics, workshop practice, electrical safety, tooling and costing.\n- **Other skills** — Teaching and instructional design, competence assessment, talking to employers about what they hire for."
-   },
-   "solutions": [
-    {
-     "n": 1,
-     "team": "Team π",
-     "title": "A three-module, 60-hour pilot: petrol servicing, EV safety and workplace readiness",
-     "summary": "A safe bridge to helper and entry-level service-assistant roles, not full certification. Sixty hours split into 24 hours of petrol two-wheeler routine service, 18 hours of EV safety and non-invasive inspection, and 18 hours of workplace readiness (job cards, customer communication, spreadsheets), costed for a 12-learner group. Garage or ITI mechanics teach from session plans and photo-led task cards. Learners must pass a safety gate first and never open battery packs. Assessment is by observed tasks and job records."
-    }
-   ]
+   }
   },
   {
    "id": "B08",
@@ -387,26 +277,7 @@
     "sponsor": "CWS Media and Outreach team. Note that this team also sponsors Brief 09, so their time is split.\n\nThe programme team will put you in touch and set up the first conversation.",
     "skillsAndBranches": "- **Branch** — CS, IT.\n- **Technical skills** — Working with third-party interfaces and their limits, scheduled jobs, data modelling, dashboard and chart design, credential handling.\n- **Other skills** — Defining metrics unambiguously, writing documentation someone else can follow, designing for handover."
    },
-   "solutions": [
-    {
-     "n": 1,
-     "team": "Syntax Surgeons",
-     "title": "AI-powered communications dashboard with an anomaly early-warning layer",
-     "summary": "One dashboard pulls campaign data from CWS's platforms, uses a metric-definition sheet for consistent calculations, and generates automated reports. AI analysis spots successful campaigns, compares platforms and recommends content types; multi-platform publishing is also proposed. A second layer watches performance continuously, raises alerts on sudden drops or spikes, and writes plain-English insight summaries with suggested next actions. Built with Media and Outreach, checked against native platform reports, and handed over with documentation and staff training."
-    },
-    {
-     "n": 2,
-     "team": "Master Mind",
-     "title": "Governance first, then a unified integration layer feeding a Looker Studio dashboard",
-     "summary": "Three linked parts, built governance first. An integration system collects approved data from the eight platforms through native connectors or APIs where they exist, and controlled exports where they don't. Data lands in a protected Google Sheet or database, validated for dates, missing values, duplicates and column changes, starting with GA4 and Search Console. A Looker Studio dashboard groups website, search, social, YouTube, email and fundraising, with period/campaign filters and labels on manual imports. Figures checked against source reports."
-    },
-    {
-     "n": 3,
-     "team": "The Ronins",
-     "title": "Zero-cost 'dual-engine' Looker Studio and schema-locked Google Sheet",
-     "summary": "Native Looker Studio connectors pull GA4, YouTube and Search Console automatically. LinkedIn, Instagram, Flodesk and Razorpay data go into four locked Google Sheet tabs with validation rules, via a 15-minute weekly CSV paste. A Google Apps Script checks the schema, computes weekly changes and tags row sources. Looker blends everything into a two-page funnel dashboard with a 'Campaign Pulse' indicator. Free on Google for Nonprofits. Alternatives: a Python CSV-contract pipeline to static HTML, or cloud ETL with Supabase and Metabase."
-    }
-   ]
+   "solutionBrief": "Build a first working prototype of a dashboard that the Centre for Wildlife Studies (CWS) Media and Outreach team can open instead of assembling the monthly report by hand from eight platforms: the website, Google Analytics, Google Search Console, Instagram, LinkedIn, YouTube, Flodesk and Razorpay. The prototype works on historical exports or sample data for a small number of these platforms, with at least one connected for automatic refresh where the platform allows access, and the others brought in through a clear, documented manual step, such as a defined export upload, because some platforms restrict or offer no usable automated access. Every metric has a written definition so that two people reading the dashboard agree on what it means, and any number entered manually is clearly marked as manual. It is treated as a data engineering and handover problem and not a charting problem, so it explains who refreshes each export, what happens when a platform renames a column, and why it is better than the spreadsheet it replaces. It comes with a handover document so that a person who is not a programmer can keep it running. Rules: no donor personal data from Razorpay or Flodesk goes anywhere it should not, including into a chart; credentials are never stored in the code or the repository; and manually entered numbers are always labelled. Connecting every remaining platform, refreshing every source on a schedule and testing against live accounts are later stages once CWS grants read-only access."
   },
   {
    "id": "B09",
@@ -437,26 +308,7 @@
     "sponsor": "CWS Media and Outreach team, who also sponsor Brief 08.\n\nThe programme team will put you in touch and set up the first conversation.",
     "skillsAndBranches": "- **Branch** — CS, IT.\n- **Technical skills** — Search and retrieval, document and image indexing, vision models for tagging, metadata design, permissions, evaluating a system for factual accuracy.\n- **Other skills** — Information architecture, designing a process people will keep using, testing for failure rather than for success."
    },
-   "solutions": [
-    {
-     "n": 1,
-     "team": "Synergy",
-     "title": "Smart photo index in Google Sheets with human-confirmed AI tags, plus an Approved Facts Desk",
-     "summary": "Photos stay in CWS Drive. A Google Sheet index holds one row per photo: date, location, species, case or event, rights status, and a Drive link. A script fills the date and case from the admissions record. AI tagging (e.g. PhotoPrism) suggests species and scene, but tags stay 'unconfirmed' until staff accept them; low-confidence ones are flagged. A register of approved statistics serves grant writers. Target: a non-photographer finds 8 of 10 photos in under 5 minutes, against today's 30–45."
-    },
-    {
-     "n": 2,
-     "team": "NOVA",
-     "title": "Approved Facts Finder, Photo Finder with confirmed tags, on a permission-aware Drive layer",
-     "summary": "Staff ask a plain question; the tool searches only approved documents. It shows the figure exactly as written, copied by code rather than generated by the model, with document, approval date, approver and link—or answers 'No approved figure found'. A photo finder builds cards from EXIF, folder names and model-suggested species, confirmed by staff, with rights shown and 'unknown' in red. Search runs as the signed-in user so Drive permissions apply. A monthly job queues new files for named approvers."
-    },
-    {
-     "n": 3,
-     "team": "Vortex",
-     "title": "Low-cost metadata and naming standards first, then a permission-aware search layer",
-     "summary": "Start cheap: agree folder conventions, naming rules and basic metadata (type, date, species, location) in CWS's existing storage, and measure find-a-file tasks before and after on a sample folder. Next, a search interface indexes permitted metadata from approved locations and shows source links, dates and previews only to allowed users. Originals stay put; it replies 'Not found' rather than guessing. A full DAM platform is an option only if scale and budget justify it. Hosting costs are noted, not quoted."
-    }
-   ]
+   "solutionBrief": "Build a first working prototype of a search tool for the Centre for Wildlife Studies (CWS) that sits on top of Google Drive, which stays as the storage, with every result linking back to the original file. The prototype works on a small, agreed set of sample folders and a handful of dummy or current approved documents, and covers the two needs in the brief. For images, a person types a plain request and finds photographs using a few key fields such as programme, species, location, date, photographer, asset type and usage rights, with a link to the file in Drive. For facts, the tool gives the answer together with its source document, its date and a link, and never the answer alone. The prototype includes a simple, repeatable way to add new material so the index does not go out of date. Rules: every answer carries its source, date and link, and an answer without a source is a defect; the system says that it does not know instead of producing a plausible number; Drive permissions are respected so nobody is shown a file they cannot open; and usage rights on photographs are shown. The central design question is what happens when the tool answers confidently and wrongly, so the prototype shows how the system knows that it does not know, includes a human check that catches whatever gets through, and is tested for failure as well as success, for example with questions that have no answer or conflicting document versions. Indexing the full archive, large-scale automatic tagging and the optional Slack integration are later stages."
   },
   {
    "id": "B10",
@@ -487,26 +339,7 @@
     "sponsor": "CWS Fundraising team.\n\nThe programme team will put you in touch and set up the first conversation.",
     "skillsAndBranches": "- **Branch** — CS, IT. Suits students interested in product decisions as much as code.\n- **Technical skills** — Data modelling, application development, integration between services, working with a language model as a component, segmentation logic.\n- **Other skills** — Requirements gathering, cost analysis, writing a recommendation that argues a case, understanding fundraising as a process."
    },
-   "solutions": [
-    {
-     "n": 1,
-     "team": "Team Challengers",
-     "title": "ReconcileFlow & TaxPort: an automated bank/UPI matcher and Form 10BD exporter",
-     "summary": "A lightweight Python module reads bank statements and Razorpay/UPI exports and fuzzy-matches reference IDs. Unmatched transactions go to an anomaly inbox, donors get secure links to supply missing PANs, and the module exports CSVs in CBDT Form 10BD format. Built first, because statutory failures carry penalties. Later: a Kanban pipeline tracking CSR tranches and utilisation certificates under Section 135, with 45-day alerts, and an offline PWA where field staff dictate notes that an NLP parser structures after sync."
-    },
-    {
-     "n": 2,
-     "team": "The Vipers",
-     "title": "A role-based donor relationship workspace first, with integrations and an AI assistant later",
-     "summary": "A secure, role-based website gives CWS staff one place for each donor or funder: identity, type, interests, giving history, interactions, documents, relationship owner and next action, with duplicate review and an audit trail. It starts with manual import of 30–50 records; Razorpay and Flodesk stay as source systems. Once stable, controlled integrations and an assistant follow—to search approved records, summarise history, draft notes and suggest follow-ups with human review. Pilot tests follow-up, handover and finance-query workflows."
-    },
-    {
-     "n": 3,
-     "team": "ElevateX",
-     "title": "Research summary only: reconciliation, event lead loss and handover gaps",
-     "summary": "The Task 4 file is a research summary with no solution section. From 15 interviews it finds four gaps: hours lost reconciling spreadsheets and payments; paper sign-up clipboards at events losing 15–20% of leads to illegible entries; donor notes scattered across laptops, inboxes and WhatsApp that disappear when staff leave; and generic 'first donation' messages reaching regular donors. CSR funders also require audited line-item ledgers. Existing CRMs poorly fit mid-sized Indian NGOs. No build approach is described."
-    }
-   ]
+   "solutionBrief": "Deliver two things for the Centre for Wildlife Studies (CWS) Fundraising team, with the second mattering more than the first. First, a working prototype on dummy or sample data that brings the history of a donor relationship into one place, showing acquisition source, interests, campaign engagement, communication history, contributions, separate handling of organisational donors (foundations, trusts and companies, who give large amounts on a reporting cycle with formal requirements) and individual donors (who give small amounts irregularly), and a suggested next step. The prototype includes a simple demonstration of connecting an AI assistant, as CWS has asked, showing what it would mean for call notes, lead history and next-step reminders to stay in one place with less manual updating. Second, a written recommendation on whether CWS should build, buy or adapt, with real costs and a clear reason, including the honest answer, if it is the right one, that CWS should not build this; this takes into account that commercial fundraising tools and Salesforce-type systems are free or discounted for non-profits but need paid configuration and maintenance. The work starts by finding out what donor records exist, in which systems (Flodesk, Razorpay, event lists and spreadsheets) and in what state. Rules: dummy data is used by default and any real record is treated as confidential; organisational and individual donors are modelled differently; an automated next-step suggestion is a suggestion to a human and never an automatic email to a donor; and the recommendation is based on evidence with real prices, not opinion. Integrations with CWS's live systems and use of real donor data are later stages."
   },
   {
    "id": "B11",
@@ -537,26 +370,7 @@
     "sponsor": "CWS Research team. Note that CWS ranked this fifth of seven, so expect less of their attention than Briefs 08 to 10.\n\nThe programme team will put you in touch and set up the first conversation.",
     "skillsAndBranches": "- **Branch** — Electronics and CS. One of the few problems here with genuine signal processing content.\n- **Technical skills** — Audio signal processing, machine learning for classification, dataset construction and labelling, evaluation under class imbalance, reproducible research practice.\n- **Other skills** — Scientific writing, working inside someone else’s project, reporting negative results honestly."
    },
-   "solutions": [
-    {
-     "n": 1,
-     "team": "SparkShift",
-     "title": "Active-learning triage pipeline: a pretrained model filters, ecologists confirm, the model retrains",
-     "summary": "Raw WAV is cut into 3-second log-mel windows matching CWS's current classifier. A pretrained model (BirdNET or ResNet/EfficientNet), tuned to catch as much as possible (F-beta, β=2), drops clearly empty windows and ranks likely calls for ecologist review. Every accept or reject is saved and used to retrain. A random sample of discarded windows is checked to measure the true miss rate. Alternatives: fine-tuning with site-noise augmentation, or an offline detector on the field laptop. Processing stays offline for confidentiality."
-    },
-    {
-     "n": 2,
-     "team": "ARKHAM",
-     "title": "Benchmark the existing classifier honestly, then build a validated dataset, then add one species",
-     "summary": "Before building anything new, the team tests how well CWS's existing classifier works on unseen-site recordings. They report per-species precision, recall, a confusion matrix and false alarms per hour, and show failures as well as successes. Every prediction links to its clip, timestamp and spectrogram; ecologists get a blind spot-check list with labels hidden. Next, a reusable validated dataset grounded in rescue-team site confirmations, then extending the classifier to one new species—only if the benchmark shows a real gap."
-    },
-    {
-     "n": 3,
-     "team": "Squad Resonance",
-     "title": "Semi-supervised triage using Google Perch embeddings and clustering, with edge hardware later",
-     "summary": "Recordings are cut into 5-second clips and embedded with Google Perch. UMAP/HDBSCAN clustering groups cicada, rain and wind noise so a researcher can discard hours of it in a few clicks. Clear calls are auto-tagged; uncertain clips go to single-keypress expert review that keeps refining the model. Success: a 60%+ cut in review time with recall above 90%, on 500 clips. Later: a microcontroller edge filter (~$90–120) that records only on sound, and solar LoRa alarm nodes for conflict warnings."
-    }
-   ]
+   "solutionBrief": "Deliver one bounded piece of work for the Centre for Wildlife Studies (CWS) Research team, finished to a standard CWS can cite, where the exact scope is agreed with the Research team and the engineering student already building the species classifier before building starts, so that nothing is rebuilt in parallel. The underlying problem is that labelled data and validation are the bottleneck, not model architecture, since someone has to listen to clips and confirm what is in them before the classifier can be extended to new species or trusted at new sites. The prototype is therefore a labelling and validation tool, working on sample or openly available audio until CWS recordings are agreed, that lets a reviewer play a clip, view it as a spectrogram, confirm or correct a label, and record who labelled what, supporting either a validated labelled dataset or an accuracy evaluation of the existing classifier, as agreed. The evaluation must reflect that the target species may appear in a tiny fraction of clips, that accuracy may be the wrong measure, and that a field ecologist must be able to check the result, so it reports precision and recall per species and lists what the model gets wrong, not only what it gets right. Methods, data handling and results are documented to a peer-reviewed standard with a reproducible method, stated assumptions and honest error rates, because a working demo with no reproducible method is a failed project here. Rules: data stays confidential and is not uploaded to a public service without permission, because recordings can reveal where threatened species live; and nothing about CWS data is published without CWS agreement. The scope may change as more labelled audio and classifier results arrive, and training a model for an additional species is a later stage."
   },
   {
    "id": "B12",
@@ -587,26 +401,7 @@
     "sponsor": "Atria Foundation, LoveAll Card. Contact given in the brief: contact@atriafoundation.org, +91 8971101055.\n\nThe programme team will put you in touch and set up the first conversation.",
     "skillsAndBranches": "- **Branch** — CS, IT. The most demanding software problem in this pool.\n- **Technical skills** — Distributed ledgers and smart contracts, cryptographic hashing and signatures, key management, systems design under regulatory constraint, privacy-preserving data design, payment flows.\n- **Other skills** — Reading legislation and turning rules into system behaviour, arguing an architecture decision on evidence, explaining a technical design to a non-technical trustee."
    },
-   "solutions": [
-    {
-     "n": 1,
-     "team": "ONE PIECE",
-     "title": "Hybrid ledger: off-chain records, a signed append-only log, published hashes and compliance routing",
-     "summary": "Each inflow is recorded once with a unique ID and tagged with source (domestic or foreign), type (CSR, donation, membership) and purpose pool. Personal and financial detail stays in a private off-chain database. A digitally signed, append-only log publishes batch hashes so auditors can detect tampering. Rule-based routing blocks foreign funds from partner NGOs at API level and stops the same rupee counted under both CSR and 80G. Blockchain anchoring is added only if the sponsor needs a neutral timestamp."
-    },
-    {
-     "n": 2,
-     "team": "AJP Atria Janata Party",
-     "title": "Enterprise ledger (AWS QLDB) with a Python compliance-routing engine and FCRA hard stops",
-     "summary": "Donor personal data sits in PostgreSQL, so DPDP erasure is possible. An append-only AWS QLDB ledger stores only anonymised transaction hashes and compliance tags. A Python routing engine tags inflows as domestic or foreign, hard-rejects foreign funds bound for partner NGOs (FCRA), and checks an NGO's CSR-1 registration before releasing money. External auditors verify the hash exports. Zero-knowledge rollups on Polygon with IPFS vaults were considered and rejected for latency and erasure concerns. A chartered accountant validates the audit exports."
-    },
-    {
-     "n": 3,
-     "team": "Nexa",
-     "title": "Digital Transparency Dashboard first, then transaction-evidence and impact trackers",
-     "summary": "This PDF has no text layer, so it was read from page images. Solution 1 is an HTML/CSS/JS dashboard on sample data showing totals received and spent, remaining balance, spending categories and a dated transaction list. Solution 2 adds per-transaction reference IDs, receipt uploads and evidence statuses. Solution 3 links spending categories to activities and outcomes. The dashboard comes first as the cheapest test, checked for accuracy, privacy and traceability with 3–5 testers. Cost example is illustrative; no interviews completed."
-    }
-   ]
+   "solutionBrief": "The LoveAll Transparency Ledger is a hybrid ledger that uses blockchain as a core pillar, for its constructs and not as a public network. Financial records stay in an ordinary database, while every key financial event is committed as a salted hash to a private, permissioned chain. Each block holds a Merkle root and the previous block's hash, is co-signed by the Foundation and an independent witness node, and is final only when both have signed; each day's block hash is published. Each simulated payment is recorded with a unique ID, tagged by source and purpose, and allocated across the Food, Education, Healthcare, Bio-Diversity and Operations pools. Every transfer passes a deny-by-default server-side check against those tags: a prohibited transfer is rejected with no override, and the partner's registration is checked before release. Field staff submit evidence by scanning a QR code or job ID, recording time, location, meal count and a photo; only supervisor-approved events count as verified impact and are hashed to the chain. A public dashboard shows totals received, allocation, disbursements and verified activities, and each member receives a receipt ID with a Merkle proof that it sits in a published block."
   },
   {
    "id": "B13",
@@ -638,26 +433,7 @@
     "sponsor": "Project Chitoor. Note this team also sponsors Briefs 14 to 17.\n\nThe programme team will put you in touch and set up the first conversation.",
     "skillsAndBranches": "- **Branch** — CS, IT, with room for Electronics students on the sensing side.\n- **Technical skills** — Payment and workflow automation, mobile data capture, offline sync, geolocation, image verification, scheduled reporting, audit trail design.\n- **Other skills** — Designing for people who will not be trained, thinking about how a system gets gamed, understanding what an auditor needs."
    },
-   "solutions": [
-    {
-     "n": 1,
-     "team": "Blitz Byte",
-     "title": "Unique tree ID/QR record, GPS-tagged field updates and a verification dashboard",
-     "summary": "Each tree gets a unique ID, optionally a QR tag. Field workers use a simple offline-capable mobile form to log GPS, status, a dated photo and any care given. A coordinator dashboard sorts trees into verified alive, needs attention, dead, missing or not recently checked, sends reminders for overdue checks, and shows donors only verified updates. Drawn from farmer interviews asking for photos, records and watering reminders. Tag loss and GPS drift are noted as risks."
-    },
-    {
-     "n": 2,
-     "team": "Orbit",
-     "title": "TREE-LIFE: a digital tree evidence passport, a multi-indicator vitality checklist and a follow-up tracker",
-     "summary": "Each tree gets a low-cost 'Digital Tree Evidence Passport' built from repeated observations. A multi-indicator vitality checklist separates uncertain cases (dormancy, drought, transplant stress) from verified ones; a follow-up tracker records scheduled checks and who is responsible for maintenance. An offline method serves workers who can't use digital forms; selected records are independently checked by professionals. A ten-tree pilot measures record completeness, ease of use, agreement with expert assessment, follow-up completion and actual cost. No survival claims without evidence."
-    },
-    {
-     "n": 3,
-     "team": "Code & construct",
-     "title": "One tree, one ID, plus a named caretaker, seasonal survival checks and a donor profile",
-     "summary": "A ten-tree pilot pairs a unique tree ID with a named caretaker and scheduled seasonal survival checks, so aftercare responsibility is clear and field workers aren't overloaded. The register shows the date of the last verified check rather than claiming a tree is alive forever; photos alone don't count as proof. A simple donor tree profile is generated from the same register only once field records are dependable. Drawn from a GKVK campus visit and public records of failed transplants."
-    }
-   ]
+   "solutionBrief": "The proposed solution is a digital tree-monitoring system that assigns a unique identity and QR code to every planted tree, enabling continuous tracking of its location, health, growth, and survival. Field workers register each tree by recording its species, GPS coordinates, initial health condition, and photographs. The QR code attached to the tree allows stakeholders to access its digital records through a simple smartphone scan. The system enables periodic inspections through automated reminders, timestamped photographs, and structured health observations. A centralised dashboard provides NGO administrators, donors, and partners with access to tree survival status, inspection history, and impact reports. This approach moves beyond simply counting planted trees to ensuring long-term survival, transparency, accountability, and evidence-based monitoring of plantation initiatives."
   },
   {
    "id": "B14",
@@ -689,26 +465,7 @@
     "sponsor": "Project Chitoor.\n\nThe programme team will put you in touch and set up the first conversation.",
     "skillsAndBranches": "- **Branch** — Mechanical, with Electronics on the sensing and control side.\n- **Technical skills** — Mechanism design, fabrication and welding, materials for outdoor use, solar and battery power, sensors and microcontrollers, calibration, cost engineering.\n- **Other skills** — Measuring a process before changing it, designing for repair, working alongside people who will use what you build."
    },
-   "solutions": [
-    {
-     "n": 1,
-     "team": "Asteria",
-     "title": "Single-motor helical self-rotating tray stack with ESP32 sensing and control",
-     "summary": "Static shelves are replaced by circular or sector mesh trays on one vertical shaft, staggered at 120° so light passes between tiers. As the shaft slowly turns, every tray cycles through sun and shade while staying horizontal, so even semi-liquid produce works. An ESP32 reads temperature and humidity, drives the motor, logs drying progress, and can send status alerts. Operators load mornings and unload evenings. Conveyor and tilting-tray designs were considered. Parts stay simple for village technicians."
-    },
-    {
-     "n": 2,
-     "team": "Muji",
-     "title": "Piezoelectric tray-indexing mechanism for soft waste-fruit drying",
-     "summary": "Built for fragile waste fruit and vegetables, this replaces motors with piezoelectric actuators. A flexure-hinged mechanism amplifies 40 µm crystal strokes to 12 mm and drives a ratchet ring that turns the circular trays 1° per pulse. The actuators are sealed against 85–95% humidity and driven with a sawtooth waveform to limit fatigue. Trials compare moisture variance, produce damage and labour against static dryers. The file name says 'study what exists', but the content is the Task 4 solution."
-    },
-    {
-     "n": 3,
-     "team": "ROBLOX_011",
-     "title": "Automated solar spice dryer: timed tray tilting, a dryness check and gravity discharge",
-     "summary": "A solar air collector heats the drying air; a small PV panel powers the fan, motors and controller. A motorised tray tilts at set intervals. Temperature, humidity and weight sensors tell the microcontroller when the spice is dry; then the tray tilts or a gate opens into a clean hopper for factory transfer. Jams, sensor faults or an open door trigger a safe stop. They would test drying time, moisture, uniformity, damage, labour and energy against open-sun drying."
-    }
-   ]
+   "solutionBrief": "The proposed solution is a fully automated solar-powered spice dryer that integrates a self-turning tray mechanism, sensor-based dryness detection, and automatic spice collection. The system uses solar thermal energy to heat the drying chamber and solar photovoltaic panels to power its electronic and mechanical components. Motorised trays automatically tilt at regular intervals to redistribute spices, ensuring uniform drying. An ESP32 microcontroller continuously monitors temperature, humidity, and weight loss through sensors to determine when the spices have reached the required dryness level. Once dryness is confirmed, the tray automatically tilts further and releases the dried spices into a collection hopper. The entire process is designed to operate with minimal human intervention."
   },
   {
    "id": "B15",
@@ -739,26 +496,7 @@
     "sponsor": "Project Chitoor.\n\nThe programme team will put you in touch and set up the first conversation.",
     "skillsAndBranches": "- **Branch** — Mechanical. The purest mechanical engineering problem in this pool.\n- **Technical skills** — Mechanism and linkage design, soil and tool interaction, fabrication, ergonomics, materials and wear, cost engineering, field testing.\n- **Other skills** — Measuring a baseline before you change anything, iterating from failure, designing for the person who has to use it all day."
    },
-   "solutions": [
-    {
-     "n": 1,
-     "team": "Aranya",
-     "title": "Low-cost push oscillating hoe with a shear-pin blade for stony ground",
-     "summary": "A push frame on a single light bicycle wheel carries a hinged double-edged stirrup blade that cuts weed roots 10–15 mm deep on push and pull strokes. A replaceable brass shear pin breaks on stone impact, protecting frame and crop. Built from local parts for about ₹1,200, in 150, 200 or 250 mm widths. Trial target on 100 m²: weeding time halved (12 to 6 hours/week) with under 1% stem damage. Alternatives: a rotary finger weeder and a depth-gauged skimmer."
-    },
-    {
-     "n": 2,
-     "team": "Team NEXUS",
-     "title": "Lightweight precision push-weeder with adjustable width and blade guard",
-     "summary": "A manual push-weeder run between crop rows, with a narrow adjustable blade and protective guard to keep safe distance from crop plants, an adjustable-width frame with a lock for different row spacings, and a design that copes with stones and uneven ground. Bill of materials (steel pipe frame, blade, rubber wheels, handle, fabrication) about ₹1,500. Testing means inspecting 20 crop plants before and after for root or plant damage, compared with the current method. The document is brief and plan-level."
-    },
-    {
-     "n": 3,
-     "team": "Xplorers",
-     "title": "Horizontal four-finger weed gripper that pulls weeds out by the root",
-     "summary": "A long-handled manual tool for areca nut plantations. Four horizontal fingers are pushed just below the soil around a weed clump. One button closes them; a second triggers an upward pull; then the fingers open to release the weeds. It aims to remove roots without disturbing crop roots. They would prototype the gripping head with local materials and test roots removed, time, crop-root damage and stone jamming against hand weeding. Fallbacks: a lever-assisted root puller and an adjustable-depth row weeder."
-    }
-   ]
+   "solutionBrief": "The proposed solution is a battery-powered, ESP32-controlled mobile robotic system designed to selectively remove weeds without harming surrounding crops. The robot features a four-wheel chassis driven by DC motors and an L298N motor driver, enabling movement along agricultural crop rows. Ultrasonic sensors detect nearby objects and measure distances, providing inputs to the ESP32 microcontroller, which coordinates the robot's movement and mechanical operations. A servo-controlled robotic arm equipped with a gripper performs controlled picking and mechanical removal of targeted weeds without using chemicals. A low-power laser module serves only as a visual indicator and does not burn or cut weeds. The system incorporates a battery and voltage regulation mechanism to provide a stable power supply to its electronic components. The robotic platform is structured into three functional layers: the drive base for mobility, the electronics deck for processing and control, and the working head for sensing and mechanical weed removal. Further development includes integrating camera-based computer vision to distinguish weeds from crops, improving the precision of the robotic gripper, and incorporating intelligent crop-row navigation and obstacle avoidance."
   },
   {
    "id": "B16",
@@ -789,26 +527,7 @@
     "sponsor": "Project Chitoor.\n\nThe programme team will put you in touch and set up the first conversation.",
     "skillsAndBranches": "- **Branch** — Mechanical.\n- **Technical skills** — Jig and fixture design, mechanism design, ergonomics, fabrication, materials, time and motion measurement, cost engineering.\n- **Other skills** — Observing work as it is actually done, iterating with the people who use the tool, resisting over-engineering."
    },
-   "solutions": [
-    {
-     "n": 1,
-     "team": "Roboinspecto",
-     "title": "Wheel-driven push seed planter: soil opener, distributor and cover in one pass",
-     "summary": "A wheeled frame pushed along a prepared row. A front opener cuts a narrow furrow, a hopper releases seeds through a distributor driven by the wheel so drops match ground travel, and a rear guide covers the seed. Aimed at small and medium plots where seeds are now placed one by one. Bench testing first (missed or double drops, blockages), then equal-length rows against hand planting, recording time, spacing, depth and effort over three runs. Alternatives include a spacing-guide dibbler."
-    },
-    {
-     "n": 2,
-     "team": "GALAXY",
-     "title": "Video-only submission (no document)",
-     "summary": "GALAXY's Task 4 submission is a single video (VID-20261031-WA0014.mp4) with no written document, so we didn't summarise it here. A reviewer needs to watch the video, or ask the team for a written approach, to fill this slot."
-    },
-    {
-     "n": 3,
-     "team": "AstraX",
-     "title": "Modular manual planting tool with a depth stop and spacing guide",
-     "summary": "A battery-free, hand-operated tool for one well-defined planting task first. It has a lightweight frame, a soil opener (guided dibber or slot opener), an adjustable depth stop, a spacing guide marking the next point, and swappable attachments for seeds, slips or saplings added only once the first version works. Robotics students build and stress-test it; CSE/ISE students run a mobile data sheet and dashboard comparing planting rate and consistency with manual planting. Later: a rolling multi-module planter or sensor-assisted version."
-    }
-   ]
+   "solutionBrief": "The proposed solution is a planting assistance mechanism that combines a simple mechanical planting system with electronic sensing and digital performance measurement to improve planting speed, accuracy, and consistency. The system is designed with adjustable planting depth and consistent spacing between plants, allowing it to adapt to different planting requirements and selected agricultural operations. Electronic sensors would be integrated into the mechanical system to measure tool movement, count planting events, and provide feedback on planting depth, depending on the final mechanical design. The collected data would enable the measurement and assessment of planting performance, helping maintain consistency throughout the operation. The mechanism is designed to be affordable, comfortable to operate, adaptable, and locally repairable, with the aim of reducing repetitive manual effort while improving planting precision and overall productivity."
   },
   {
    "id": "B17",
@@ -839,26 +558,7 @@
     "sponsor": "Project Chitoor, education work.\n\nThe programme team will put you in touch and set up the first conversation.",
     "skillsAndBranches": "- **Branch** — CS and IT for the software and monitoring, Electronics for power and connectivity. Also suits students who want research and fieldwork.\n- **Technical skills** — Offline-first content delivery, local caching and syncing, low-power and battery-backed systems, usage logging and analysis, Android device management.\n- **Other skills** — Structured root-cause investigation, interviewing people who may not tell you the real reason, designing a pilot, reporting an unwelcome finding."
    },
-   "solutions": [
-    {
-     "n": 1,
-     "team": "Invaders",
-     "title": "Ready-to-run kiosk tablets with preloaded offline content, plus a named tablet in-charge",
-     "summary": "Field staff preload free, curriculum-aligned offline content (DIKSHA) once, over a good connection. Each tablet is locked into a kiosk launcher (about $2 per tablet per month) that opens straight into a lesson, so teachers need not set up anything. A named in-charge handles charging, hand-out and log-ins within a fixed timetable slot. The pilot runs 5–10 tablets for four or more weeks, past the usual three-week fade. Working if use in weeks 4–6 stays near week 1."
-    },
-    {
-     "n": 2,
-     "team": "Pixel Pioneers",
-     "title": "Offline-first lesson kit plus a simple device register and care routine",
-     "summary": "Lesson-aligned videos, pictures, quizzes and activities are stored on tablets so they work without internet, tested first on one topic with one class. Every tablet is numbered; a register tracks condition, charging, faults, date reported, who is responsible and repair status. A named device-care teacher runs a fixed charging routine, records faults the same day, follows up with a repair contact and does a weekly count. After 2–4 weeks they measure how fast faults are noticed and fixed."
-    },
-    {
-     "n": 3,
-     "team": "Marvel-X",
-     "title": "Ready-to-use offline lessons with teacher guides, plus automatic usage tracking",
-     "summary": "A small set of curriculum-matched lessons built from content the school already has, each with subject, class level, objective, duration and a short teacher guide, downloaded in advance so no live connection is needed. They pilot one class and one subject within the existing timetable and measure setup time, interruptions, completion, participation and a short learning check. A second solution logs tablet usage automatically so the barrier that matters most shows up. Cause of non-use is still unproven."
-    }
-   ]
+   "solutionBrief": "The proposed solution is a low-cost, offline-first digital learning system that integrates existing school tablets into regular classroom activities through preloaded educational content, structured device management, and automated usage monitoring. Field staff preload curriculum-based lessons from the DIKSHA platform onto the tablets, allowing students to access learning materials without an active internet connection. A one-tap launcher enables students to open lessons directly, while an optional kiosk-mode tool restricts access to the designated learning application. A dedicated local coordinator or trained student monitor is assigned responsibility for charging, distributing, and managing tablet logins, while the headmaster allocates a fixed weekly tablet-based learning period within the school timetable. The system automatically records usage data, including the number of active tablets, sessions per tablet, and average session duration, eliminating manual reporting by teachers. Field staff review these records weekly through a simple tracking sheet, with a scheduled intervention if usage declines for two consecutive weeks. The solution utilises existing tablets and charging infrastructure without requiring additional hardware or dedicated servers, creating a structured, sustainable digital learning environment with minimal additional workload for teachers."
   },
   {
    "id": "B18",
@@ -890,26 +590,7 @@
     "sponsor": "SELCO Foundation, Innovation Team. Engaged through Sushma at Xcelerator. Assignment issued 5 September 2026.\n\nThe programme team will put you in touch and set up the first conversation.",
     "skillsAndBranches": "- **Branch** — CS, IT. Open to any branch for the research side, since the subject matter spans agriculture, animal husbandry, textiles and small business.\n- **Technical skills** — Information retrieval, document parsing and extraction, citation tracking, working with language models under a factual-accuracy constraint, automated document generation.\n- **Other skills** — Desk research at a professional standard, judging source credibility, writing to a fixed structure, working to a review cycle with external deadlines."
    },
-   "solutions": [
-    {
-     "n": 1,
-     "team": "Synerbyte",
-     "title": "Cite-or-refuse evidence ledger plus a field kit that feeds it local numbers",
-     "summary": "Every number sits in one ledger row with value, unit, year, source and page, date accessed, scope (national, state or local) and verification status. The engine drafts a sentence only from a complete row; otherwise it writes 'No data found' and logs what it searched. A field kit follows one lot through the chain, recording quantities, losses, deductions and prices by specification; these enter the ledger as field-observed data. Drawn from ten interviews and mismatches such as 47.3% vs 46.94%."
-    },
-    {
-     "n": 2,
-     "team": "Nebula",
-     "title": "Standardised value-chain research template first, then a source-linked research assistant",
-     "summary": "A common template for SELCO's research decks: stages and activities, stakeholders, costs and prices, equipment and energy, losses, existing technologies, and source, year and location for each figure. Missing data is marked 'data not found' or 'requires verification' rather than guessed. The template is tested first against the current workflow, counting traceable sources and unresolved gaps. Later, a research assistant over a curated document set answers value-chain questions with references back to the originals."
-    },
-    {
-     "n": 3,
-     "team": "SynthX",
-     "title": "Strict grounded RAG engine with table extraction and a human citation-audit dashboard",
-     "summary": "A ChromaDB vector store holds only approved PDFs (NABARD, ICAR, SFAC, commodity boards). The model answers only from retrieved chunks, and below a similarity threshold it must output 'No Sourced Data Found', which goes into a 'Data Gap Identified' box in the 10-section deck. Numbers bypass the LLM entirely: Camelot or LlamaParse table parsing feeds python-pptx templates. A Streamlit dashboard shows each metric next to its source snippet, and an analyst must click 'Verify Citation' before it reaches the deck."
-    }
-   ]
+   "solutionBrief": "Build a working prototype of a solution to a real problem in an agricultural value chain, as part of SELCO Foundation's agri innovation programme. The team has chosen the value chain [value chain, e.g. honey, fisheries or bamboo] and, from its research and mapping of that chain's stages, actors and existing interventions, has identified the problem statement [problem statement, e.g. fish spoils during the day without ice] at the [stage, e.g. retail] stage, where the existing solutions are [existing solutions] and the solution status is [Adapt: a solution exists but end users don't have it / Improve: it exists but is too costly, too big, grid-dependent or a poor fit / Innovate: nothing practical exists yet]. The prototype should be a [hardware solution such as a machine, solar or storage system, cold chain unit or work shed / soft solution such as an SOP, training material, branding and packaging kit, licence or certification guide, digital tool, or market-linkage and finance model / a combination of both] that directly solves this problem for its end users [who the end users are and at what scale], and should be built to work with local conditions such as low cost, limited or no grid power, and easy maintenance. Alongside the working prototype, the team must deliver four things for the chosen problem statement: a solution concept (hardware, soft or both, and whether it adapts, improves or innovates), the fit with end users (who it serves, at what scale and what it replaces), the cost and business case (unit cost, who pays and how it pays back), and a pilot plan (sites, partners, timeline and what will be measured). The prototype should be demonstrable end to end, with a simple test showing that it addresses the stated problem, and should be documented well enough for another group or partner to reproduce, improve or pilot it. Out of scope are full-scale manufacturing, detailed financial modelling, and solving problems outside the chosen problem statement."
   },
   {
    "id": "B19",
@@ -940,26 +621,7 @@
     "sponsor": "Project SparkL founders. This is their third problem in the pool alongside Briefs 06 and 07.\n\nThe programme team will put you in touch and set up the first conversation.",
     "skillsAndBranches": "- **Branch** — CS, IT. The most demanding language-model problem in this pool, and not a wrapper exercise.\n- **Technical skills** — Controlling and constraining model behaviour, evaluation design for open-ended systems, conversation and dialogue design, state modelling, offline and low-bandwidth delivery, Kannada language handling.\n- **Other skills** — Understanding pedagogy before automating it, designing a training experience, measuring whether a person actually got better, working with vulnerable-group safeguarding."
    },
-   "solutions": [
-    {
-     "n": 1,
-     "team": "Ctrl Freaks",
-     "title": "State-based simulated child: an LLM held in place by a learner card and a state controller",
-     "summary": "Each simulated learner comes from a structured learner card: what the child can do, the misconception to show (e.g. recites 1–10 without understanding cardinality), typical responses, and what evidence may change its state. The language model writes natural dialogue; a separate state controller checks every turn, so the avatar can stay wrong after poor teaching and doesn't 'learn' just because the adult insists. Twenty scripted conversations are scored by two reviewers. Next: a facilitator-in-the-loop studio and a Kannada low-bandwidth kit."
-    },
-    {
-     "n": 2,
-     "team": "Mosaic",
-     "title": "Interactive teaching scenarios first, growing into hybrid practice with founder review",
-     "summary": "The plan starts with a digital set of preloaded classroom scenarios (e.g. a child struggling with counting or subtraction). Facilitators choose a teaching move, see likely outcomes and get feedback based on SparkL's approved guidelines, and it works with limited connectivity. Founders review the scenarios for accuracy. In the longer term, facilitators practise independently, including with an AI simulated learner that can make mistakes, and the system summarises common difficulties so founders review summaries instead of supervising every session."
-    },
-    {
-     "n": 3,
-     "team": "Ingenium",
-     "title": "Facilitator Development System: toolkit, staged practice pathway and observation rubric",
-     "summary": "A non-AI approach to scaling facilitation skill. It combines a competency checklist of observable behaviours, a standard session toolkit (plan template, timings, materials, reflection prompts, guidance for common challenges) and a staged pathway: observe, understand, rehearse, co-facilitate, lead under observation, readiness review, independent delivery. A shared rubric and feedback record track progress. The pilot is one mock workshop testing whether two observers apply the rubric consistently. It does not propose a simulated student."
-    }
-   ]
+   "solutionBrief": "We propose building a web-based practice and feedback platform for SparkL's facilitators. Facilitators chat with a simulated child learning early number sense (counting and understanding numbers up to 20), choosing from a small set of personas such as a shy child who guesses or a distracted child who counts by rote. The core idea is that the child's learning is controlled by a simple rules engine written in code, not by an AI model: it holds a small hidden state (can recite numbers, can count objects, understands \"how many\", engagement, and one misconception) and updates it using a small, editable set of SparkL pedagogy rules, so good teaching leads to slow, realistic progress while bad teaching (giving the answer, rushing, praising a guess) leads to no progress or a stronger misconception. The child's replies come from templates tied to that state, optionally reworded by an LLM that is never allowed to show skills the child has not learned. When a session ends, the platform saves the transcript and a rule-by-rule scorecard, shows the facilitator a short summary, and sends flagged moments to a simple founder dashboard where the founders can review sessions and leave comments that the facilitator sees on their next login. This covers both halves of SparkL's training day: practice for facilitators, and feedback back up to the founders. The prototype uses only made-up personas and conversations (no real child data), is text-first so it can run on a modest phone, starts in English with the language layer kept separate so Kannada can be added, and is proven by a test that runs scripted good and bad teaching and shows that the child progresses only with good teaching."
   },
   {
    "id": "B20",
@@ -990,26 +652,7 @@
     "sponsor": "Atria Foundation, under its Bio-Diversity pillar.\n\nThe programme team will put you in touch and set up the first conversation.",
     "skillsAndBranches": "- **Branch** — CS and Electronics. Strong computer vision content.\n- **Technical skills** — Computer vision and re-identification, metric learning and embeddings, open-set recognition, working with small and imbalanced datasets, human-in-the-loop system design.\n- **Other skills** — Reading and building on published research, scientific writing, reporting error honestly, handling sensitive data."
    },
-   "solutions": [
-    {
-     "n": 1,
-     "team": "GarudaX",
-     "title": "A re-ID engine that can say 'I don't know', plus a review workbench and location-safe data",
-     "summary": "An open-source ear detector and contour matcher (after Weideman 2020 and Kulits 2021) is fine-tuned on 200–300 authorised photos of 50 or more elephants. Mark features (tusks, notch positions) narrow the shortlist; a photo-quality score and 'possible new individual' threshold are set on held-out animals. Results are blind-tested as top-1/top-5 accuracy, wrong acceptances and refusal rate. Researchers confirm matches in a review-and-enrol workbench. GPS is stripped on upload and kept separately so locations cannot leak; this is red-teamed by outsiders."
-    },
-    {
-     "n": 2,
-     "team": "Team Ascend",
-     "title": "Quality-aware human-in-the-loop system built on ear-morphology matching",
-     "summary": "Computer vision detects the elephant, extracts ear features and ranks candidate matches from the reference catalogue; an expert makes the final decision. Image-quality checks return 'Insufficient image quality' instead of guessing. Usable photos with no good match return 'Unknown individual: expert review required'; provisional identities are created only through approved review. Evaluation on a held-out dataset reports accuracy among accepted predictions, rejection rate and false matches for each image-quality level. Recommended over a manual catalogue or AI alone."
-    },
-    {
-     "n": 3,
-     "team": "Team Forge",
-     "title": "Explainable match assistant on a structured identity catalogue, with image-quality triage",
-     "summary": "A user uploads a photo and gets a ranked list of known elephants. Each candidate highlights supporting evidence (ear fold or notch, scars, tail, tusks) and is labelled Likely Match, Needs Review or Possible New Individual, with a person always confirming. It sits on a searchable catalogue of verified IDs, reference photos, attributes and non-sensitive sightings, with duplicate warnings. Triage marks photos Ready to Compare, Limited Evidence or Retake. First build: catalogue, candidate retrieval and review states; stronger AI later."
-    }
-   ]
+   "solutionBrief": "A human-in-the-loop identification workbench is built on a structured catalogue of Asian elephants, with one record per animal holding a unique ID, reference photographs from the left, right and front, coded attributes such as ear folds, nicks, scars, tail and tusk status, and sighting dates. Each photograph is scored for sharpness, viewing angle, lighting and occlusion, and marked Ready to Compare, Limited Evidence or Retake; only usable images are matched. An AI or statistical model trained on authorised photographs learns for itself which features uniquely identify each elephant and returns five ranked candidates with similarity scores and supporting evidence, or reports \"possible new individual\" when every score is low. A reviewer chooses Confirm, Reject or Can't decide, and a match stands only if a second, independent reviewer also confirms. A new animal gets a temporary code from three photographs and is confirmed after a second sighting on a different day; nothing enters the catalogue automatically. GPS and time are stripped from each image on upload and kept in a separate encrypted store, linked only by a random sighting key. The catalogue and review workflow come first, so the system is useful before the model is accurate."
   },
   {
    "id": "B21",
@@ -1040,26 +683,7 @@
     "sponsor": "Atria Foundation, under its Bio-Diversity pillar.\n\nThe programme team will put you in touch and set up the first conversation.",
     "skillsAndBranches": "- **Branch** — CS and Electronics, with a strong pull for anyone interested in ecology or statistics.\n- **Technical skills** — Statistical estimation under imperfect detection, combining heterogeneous data sources, species classification from images or audio, sensor deployment, data visualisation.\n- **Other skills** — Reading ecological literature, stating uncertainty, resisting the urge to claim completeness."
    },
-   "solutions": [
-    {
-     "n": 1,
-     "team": "Euphoria",
-     "title": "Multi-method biodiversity evidence estimator for one real site, plus an uncertainty dashboard",
-     "summary": "At one permitted site, the team combines two complementary methods, such as repeated acoustic or point-count surveys plus camera traps. Every record logs method, time, location precision, survey effort, identification confidence and an evidence link; uncertain IDs stay uncertain. Blind spots are documented per method; occupancy modelling is used only if a statistics mentor confirms support—otherwise labelled 'evidence coverage'. A plain-language dashboard shows detections, effort, data-quality flags and the next survey that would reduce uncertainty. Threatened-species locations are blurred."
-    },
-    {
-     "n": 2,
-     "team": "Beyond Impact",
-     "title": "Paired human point-counts and passive acoustic recorders at Jakkur Lake, with occupancy modelling",
-     "summary": "In a mapped pilot area of Jakkur Lake, Bengaluru, trained observers run repeated point-count surveys at fixed points while acoustic recorders capture the same points and time windows. A competent reviewer verifies uncertain calls; detection histories feed a multi-method occupancy model estimating occupancy and each method's detection probability, if sample size allows. Evaluation compares overlap and method-only detections, recorder uptime and single-method versus combined estimates, with confidence intervals. Partners: a local ecologist, the lake authority, volunteers and a statistics mentor."
-    },
-    {
-     "n": 3,
-     "team": "Team ASHTA-X",
-     "title": "Pilot camera traps with AI-assisted review, then add acoustic sensors",
-     "summary": "Start small: camera traps at a permission-approved site with a short target-species list. Humans review every image; AI species suggestions are scored against human labels for missed detections, false positives and accuracy. Exact locations stay private; only approved general alerts go to forest staff. If a gap shows up, a clock-synced microphone is added and camera-only, audio-only and combined detections are compared, removing duplicates and reporting uncertainty. Solar power and live alerts come last. Costs are drivers, not invented totals."
-    }
-   ]
+   "solutionBrief": "An experiment on one mapped unit of land uses several methods on the same unit in the same period: trained observers doing repeated point counts, an AudioMoth-type sound recorder left at the same fixed points, and eDNA samples of DNA traces left in water and soil. The boundary, fixed points, target group and visit dates are agreed, and observers follow the same steps on every visit. Every record goes into one evidence table with the method, date, effort, identification certainty, and a link to the photo, audio or lab result. For each target species, the records are fitted with a multi-method occupancy model in the free R package unmarked, giving the chance that the species lives in the unit and the chance that each method finds it, each with a range. Public records from eBird, iNaturalist, GBIF and India Biodiversity Portal are shown as background only, never added to the model. A dashboard shows what each method found beside the effort behind it and keeps observed records separate from modelled estimates. Exact coordinates and raw files are open only to named project members, and comparing the methods shows which mix gives the closest estimate of the unit's biodiversity."
   },
   {
    "id": "B22",
@@ -1090,14 +714,7 @@
     "sponsor": "Atria Foundation.\n\nThe programme team will put you in touch and set up the first conversation.",
     "skillsAndBranches": "- **Branch** — Mechanical, with Electronics on control and teleoperation. The most demanding mechanical problem in the pool.\n- **Technical skills** — Mechanism and gripper design, climbing and traction systems, structural analysis and failure modes, actuators and control, remote operation, safety engineering, cost engineering.\n- **Other skills** — Reading prior art properly, measuring where time actually goes, designing for the worst tree rather than the best one."
    },
-   "solutions": [
-    {
-     "n": 1,
-     "team": "SkillOriented",
-     "title": "Semi-autonomous ring-clamp climbing robot with a remote cutter and rope lowering",
-     "summary": "An adjustable ring frame clamps around the trunk. Geared DC motors drive gripping wheels to climb and descend while the operator stays on the ground, watching through a wireless camera. At the crown, a remote cutting arm detaches the bunch, which comes down on a controlled rope. An ESP32 handles control, with an emergency stop and anti-fall protection. Alternative: a ground winch and rope that lifts a lighter unit. Evaluation covers climb success, cycle time, tree compatibility, safety and cost."
-    }
-   ]
+   "solutionBrief": "The proposed solution is a software simulation of a robotic coconut tree-climbing and harvesting system that models the adjustable tree-gripping mechanism, the motorised climbing assembly, and the robotic cutting arm, rather than a physical robot. In a robotics or physics simulation environment such as Gazebo with ROS, Webots, or MATLAB/Simulink, a virtual structural frame with adjustable clamps is set up for different trunk diameters, and high-traction wheels or tracks driven by simulated electric motors with gear reduction move the robot in a controlled way along the tree trunk. Mechanical balancing supports are modelled so that stability during climbing, harvesting, and descent can be tested, including variations in trunk texture and inclination. Once the simulated robot reaches the coconut bunch, the robotic arm extends towards it and positions the cutting tool for controlled separation of the bunch while minimising damage to the tree, and the robot then descends safely using the motorised traction mechanism. Safety features such as anti-slip traction, emergency shutdown, motor overload protection, mechanical locking or braking, and backup power for descent during a power failure are represented in the simulated control logic and tested under fault scenarios. Different tree structures and operating conditions can be tried to check adaptability, setup complexity, and expected manufacturing and operating costs. Building the physical robot can be considered later as an optional step, guided by the simulation results. Final output: a simulation-based prototype, not a physical hardware build."
   },
   {
    "id": "B23",
@@ -1127,26 +744,7 @@
     "sponsor": "Atria Foundation.\n\nThe programme team will put you in touch and set up the first conversation.",
     "skillsAndBranches": "- **Branch** — Electronics primarily, with CS for the analysis. Genuine instrumentation and signal processing content.\n- **Technical skills** — Biopotential measurement, electrode design, low-noise amplification, signal processing, time-series classification, experimental design and statistics.\n- **Other skills** — Designing an experiment that can disprove your own hypothesis, reading scientific literature critically, separating a real effect from a compelling demonstration."
    },
-   "solutions": [
-    {
-     "n": 1,
-     "team": "BrahmAstra",
-     "title": "Non-invasive hydrogel stem collar, a two-plant divergence algorithm and a buzzer alert",
-     "summary": "A 3D-printed stem clip holds Ag/AgCl electrodes in a long-life glycerol-agarose gel and feeds a high-impedance AD8221 amplifier with a 20 Hz filter to remove mains hum. An ESP32 compares a drying plant with a watered control using 60-minute rolling RMS variance and flags drought after a 3σ divergence lasting 90 minutes. A buzzer acts only as an alarm, never as evidence. They plan a 96-hour dry-down on 8 tomato plants and report divergence 28–36 hours before visible drooping."
-    },
-    {
-     "n": 2,
-     "team": "Velocity",
-     "title": "Blinded early-warning lead-time trial, then a 'check-first' list for nursery rounds",
-     "summary": "In a nursery, half the potted plants are kept watered and half dried, all on the same low-cost logger with soil-moisture probes. An alert rule is fixed in advance; a blinded scorer rates daily leaf photos, giving each plant's hours of warning before wilting versus a moisture-only rule. An open recorder adds light, temperature, humidity, motion and a dummy noise channel; data is released openly. Only if the signal holds does a morning 'check-first' list follow. Based on 12 interviews."
-    },
-    {
-     "n": 3,
-     "team": "Team Innovia",
-     "title": "Low-cost plant electrical-signal monitor, extended with environmental sensors and a dashboard",
-     "summary": "Electrodes on a plant feed an amplifier and a microcontroller or data logger. The team first records a baseline of normal activity, then readings under controlled stress, looking for consistent changes before visible symptoms—because everything else depends on accurate readings. Next, soil-moisture, temperature and humidity sensors are recorded alongside to separate causes of stress; an analytics dashboard shows signal graphs and baseline comparisons. Built on advice from an agricultural engineer and a botany faculty member. No market-ready claims are made."
-    }
-   ]
+   "solutionBrief": "The solution is a single proof-of-concept experiment that uses the electrodes already researched by the teams to record electrical signals from plants, without designing or selecting new hardware. The electrodes are fitted to the plants and connected to a recorder that logs the signal continuously. Plants are recorded first while healthy and then under stress, such as lack of water or disease, alongside control plants that are kept healthy and measured the same way, and visible symptoms are noted independently of the signal so the two can be compared. The recordings are analysed for patterns that separate stressed or diseased plants from healthy ones, and those patterns are tested as a prediction: whether the signal alone can say that a plant is stressed or diseased, and whether it does so before symptoms are visible. The outcome is a demonstration of whether plant stress shows in the electrical signal and can be predicted from it, reported with plant numbers, effect size and confidence, whichever way the result falls."
   },
   {
    "id": "B24",
@@ -1178,26 +776,7 @@
     "sponsor": "InspireMinds.\n\nThe programme team will put you in touch and set up the first conversation.",
     "skillsAndBranches": "- **Branch** — CS and IT for the intervention and data, Electronics for sensing and wearables. Open to any branch with an interest in behavioural science or statistics.\n- **Technical skills** — Experiment design, measurement instrumentation, mobile and wearable data capture, time-series and statistical analysis, privacy-preserving data handling, interface design for daily use.\n- **Other skills** — Research ethics and consent, running a study with human participants, recruiting and retaining them, reporting a result that disappoints the sponsor."
    },
-   "solutions": [
-    {
-     "n": 1,
-     "team": "Sprits",
-     "title": "Weekly 'goal, barrier, small action, reflect' cycle, plus micro-challenges and optional peer check-ins",
-     "summary": "Each student picks one goal, names what usually stops them, plans one small action and spends five minutes a week reflecting and adjusting. Schedule changes are expected, and writing is kept to a few lines. Alternatives are shrinkable one-week micro-challenges and optional peer check-ins with no scores or monitoring. Pilot: 10–15 volunteers at one college, six weeks on paper or a simple form, feedback chats at weeks 3 and 6, and a follow-up at week 10 after support ends."
-    },
-    {
-     "n": 2,
-     "team": "PixelCoders",
-     "title": "10-minute 'wind-down switch' if–then card for sleep, with no app and no streaks",
-     "summary": "A one-page paper or phone card. The student picks a cue they already have (brushing teeth, the phone going on charge), chooses one to three actions (Do Not Disturb, phone away from the bed) and writes an if–then plan, drawing on implementation-intention research. A missed night is just a missed night. It comes from student surveys on irregular bedtimes. A seven-day co-designed trial has a week-seven follow-up. Later options: a one-message 'quiet buddy' check-in and a one-tap evening alarm guide."
-    },
-    {
-     "n": 3,
-     "team": "Team Vanguard",
-     "title": "12-week Personal Growth Challenge with buddy-verified proof and a waitlist evidence study",
-     "summary": "Over 12 weeks, students choose a goal and one observable action that counts as proof, pair with a buddy, and complete a two-minute weekly check-in that the buddy confirms, targeting the drop-off around week 7. Behaviours are measured at weeks 0, 3, 7 and 12 against a waitlist group, with an independent university or NGO partner reviewing anonymised results. Trained student champions running an exam-mode version follow in phase 2. InspireMinds and the college would deliver it, with grant support."
-    }
-   ]
+   "solutionBrief": "Build a working prototype of a Personal Growth Framework for the NGO InspireMinds: a web platform that helps people discover why they think, feel and behave the way they do, and then gives them practical ways to change. The platform has two connected parts. Part 1 is an awareness framework: a reusable structure where different self-discovery activities (a game or interactive challenge, a short story or real-life scenario, a simple experiment or simulation, and a quiz) can be added as configurable content rather than hard-coded pages, with reflection questions built into the activity itself at the moment of the choice (for example, after a peer-pressure game: \"What made you choose that option? Would you choose the same if nobody were watching? What could help you choose differently next time?\") so the participant moves from discovering the problem, to reflecting on it, to identifying possible solutions. Part 2 is a behaviour-transformation framework: a space where participants practise methods such as guided breathing or mindfulness, a Sedona Method-inspired release exercise, journalling, an emotional-regulation technique and a habit tracker, with the ability to practise regularly, log what they did, and view their progress over time, and where an activity's outcome can suggest a matching practice (for example, an exam-anxiety discovery leads to a calming-breath practice). The prototype should include participant sign-in with a simple profile, an admin screen for adding or editing activities and practices without code changes, a progress dashboard, and at least two complete example journeys, such as a \"fear of failure and exam anxiety\" journey and a \"phone usage habit\" journey, each moving from a discovery activity to reflection to a recommended practice and habit tracking. It must be built so new activities, techniques and personal-growth topics can be added later, must work on a modest phone with a light, text-first interface, must avoid collecting sensitive personal data beyond what the demo needs, and must present itself as self-discovery support and not as therapy or medical advice. Out of scope are full-scale content libraries, advanced AI personalisation, and peer-support features beyond a simple optional placeholder."
   },
   {
    "id": "B25",
@@ -1229,26 +808,7 @@
     "sponsor": "Atria Foundation.\n\nThe programme team will put you in touch and set up the first conversation.",
     "skillsAndBranches": "- **Branch** — Electronics for the wireless and hardware side, CS and IT for the software and the caching. One of the more balanced problems in this pool.\n- **Technical skills** — Wireless networking and capacity planning, local caching and content delivery, adaptive streaming, embedded and low-power hardware, load testing at realistic scale.\n- **Other skills** — Unit economics, content licensing basics, reading a regulated environment, testing a claim rather than demonstrating a feature."
    },
-   "solutions": [
-    {
-     "n": 1,
-     "team": "Team NEXTERA",
-     "title": "BusBox: a ₹-cheap Raspberry Pi onboard Wi-Fi server running audio-first 'SunoSafar' content",
-     "summary": "A Raspberry Pi Zero 2 W with a 64 GB SD card in a sealed box runs on about 3 W of vehicle power and serves a local Wi-Fi captive portal (hostapd, dnsmasq, lighttpd). Passengers use a browser—no app, no data. Video choked 2.4 GHz Wi-Fi, so content is audio and text first (64 kbps) for 30+ users. Free to riders (0 of 34 would pay over ₹10), operator-hosted and CSR-funded. Depot card-swap sync comes later."
-    },
-    {
-     "n": 2,
-     "team": "Zero civicsense",
-     "title": "Offline onboard media server with a download-first player (research dossier, not yet validated)",
-     "summary": "A local onboard server stores licensed media so railway passengers can watch without mobile internet. A download-first player is proposed so completed files keep playing when Wi-Fi drops. The next step is a lab prototype serving at least 30 devices from a local cache with the internet off, plus a per-ride cost model. Caveat: the document says it is a pre-validation dossier compiled partly from AI-generated research texts (qwen, gemini), with sketches, video and research log still missing."
-    },
-    {
-     "n": 3,
-     "team": "Team Omega",
-     "title": "Onboard local Wi-Fi media portal with a hybrid free tier and ₹10 pass",
-     "summary": "A managed media server and access points on a pilot coach store rights-cleared content before departure. Passengers connect, open a captive portal and stream with no external internet. A sponsor-supported free tier covers public-service clips, short videos, audio and learning content; a ₹10 one-ride pass unlocks a wider catalogue with no auto-renewal. A curated social-impact playlist (health, skills, careers) is tested too. Phases: validate with passengers and RailTel/Railways, prototype the portal, then pilot with limited users. No premium films initially."
-    }
-   ]
+   "solutionBrief": "A proof of concept uses a small server and Wi-Fi access point in the coach — a single-board computer and access point costing a few thousand rupees — that opens a web portal on any passenger's phone, with no app, no account and no mobile data, and is pushed until it breaks. Early bench tests suggest one low-cost access point stalls beyond 12 to 14 video streams, while audio uses a fraction of the airtime, so the starting point is audio first, with text and limited low-resolution video. The work maps those limits at railway scale and which inexpensive methods move them, including lower bitrates, stream caps and caching popular files. Passengers connect and play in a phone browser without help, including on budget phones. The unit runs sealed and unattended on the train and is refreshed at the depot, and every choice favours options that could run within ten rupees a head at scale. Success is measured by serving at least 25 phones at once from one unit with the internet off, at most one stall per handset in ten minutes, a measured breaking point for audio and video, and a journey-length unattended session on rights-cleared content only."
   },
   {
    "id": "B26",
@@ -1278,26 +838,7 @@
     "sponsor": "Atria Foundation.\n\nThe programme team will put you in touch and set up the first conversation.",
     "skillsAndBranches": "- **Branch** — CS and IT. Suits students who want product and research work more than heavy engineering.\n- **Technical skills** — Matching and recommendation logic, accessible interface design for older users, lightweight backend, privacy-aware data handling.\n- **Other skills** — Interviewing on both sides of a market, testing a demand assumption before building, accessibility, reporting a conclusion the sponsor did not expect."
    },
-   "solutions": [
-    {
-     "n": 1,
-     "team": "Society Saviours",
-     "title": "Human-led managed work matching, plus an employer task-design programme",
-     "summary": "A coordinator records an employer's defined task (training, mentoring, specialist advice, a short project) with skills, duration, budget and conditions. They check an older professional's interest and consent, make the introduction and follow up, using only calls, a spreadsheet and a written brief—because NCS and SACRED already exist and software comes later. A second strand helps businesses and NGOs turn small needs into budgeted tasks. Success: one genuine agreed assignment with a documented outcome, not sign-ups; work is never promised."
-    },
-    {
-     "n": 2,
-     "team": "Alpha achievers",
-     "title": "Verified Work Opportunity Hub with assisted registration",
-     "summary": "A mobile-friendly site with large text listing verified flexible jobs, consulting, tutoring, mentoring and community roles for people aged 60 and over. Each listing shows duties, location or remote, hours, pay (or unpaid), skills, accessibility notes and a contact. Applications by form, phone or with family help; misleading listings can be reported. Pilot: a landing page and spreadsheet directory of 10–20 verified opportunities. Later: skills and micro-work matching plus age-inclusive employer partnerships. User insights are still noted as hypotheses."
-    },
-    {
-     "n": 3,
-     "team": "Team Elight",
-     "title": "Wrong file submitted: a Task 1 problem report, no solution",
-     "summary": "The Task 4 link points to a Task 1 report ('WAVE_ASIP_TASK1_Work_After_60_Years'), not a solutions document. It reviews evidence on working after 60 (WHO and ILO sources, Census 2011 figures, data gaps) and stakeholder interests, and recommends flexible options such as reduced hours, consulting and mentoring, fair hiring and training. It proposes no concrete solution or build approach. Ask the team for its actual Task 4 file before publishing."
-    }
-   ]
+   "solutionBrief": "A matching service starts with employers, and a simple mobile app gives field coordinators a list of employers to visit and a queue of tasks in progress, so a task can be handed over without losing anything. The app guides each visit towards a clear problem an experienced person could solve in 2 to 10 hours a week, recorded as a task brief with a named owner, expected output, timeframe and budget. General interest cannot be recorded as a vacancy, unpaid roles are never offered in place of paid work, and matching starts only after the task is approved. A consent-based register holds older professionals' skills, hours, travel range and limits; they can register by phone or with a family member's help, in Kannada or English, and consent is taken at registration and again before each introduction. The app suggests a shortlist and explains why each person fits; the coordinator makes the introduction, and the first job is confirmed only when both sides agree in writing. The app sends check-in reminders, closes a task only when the result is recorded, and tracks each employer through six stages: contacted, interviewed, interested, willing to pilot, pilot completed and repeat engagement."
   },
   {
    "id": "S01",
@@ -1326,7 +867,8 @@
     "findingYourApproach": "We would organize pet and product information into a single platform, use the available pet details to provide personalized product guidance, include health reminders and preventive-care support, and connect pet owners with reliable resources while encouraging veterinary consultation for diagnosis and treatment.",
     "rules": "• Product guidance should be based on the available pet information such as breed, age, weight, symptoms, and dietary needs.\n\n • The platform should encourage veterinary consultation for diagnosis and treatment.\n\n • The system should focus on providing convenient and reliable resources for pet owners.\n\n • Only the available technical resources, data, time, and budget can be used.",
     "doneIn90Days": "By the end of 90 days, we will have developed a working prototype of the RESQ-Veterinary AI Market Place that brings veterinary medicines, pet food, supplements, and healthcare products into a single platform. The prototype will demonstrate AI-based personalized product guidance using pet information such as breed, age, weight, symptoms, and dietary needs, along with health reminders and preventive-care support. We will also document the system workflow, product and pet information structure, AI-based recommendation approach, testing results, limitations, and the role of veterinary consultation, along with a final prototype demonstrating the feasibility of the proposed solution."
-   }
+   },
+   "solutionBrief": "The RESQ Veterinary AI Marketplace is a single AI-powered platform for veterinary medicines, pet food, supplements, and healthcare products. Pet and product information is organised in one place, and AI analyses details such as breed, age, weight, symptoms, and dietary needs to offer personalised product guidance, health reminders, and preventive-care support. The platform brings these veterinary and pet-care resources together and connects pet owners with convenient, reliable product information, while still encouraging veterinary consultation for diagnosis and treatment. A working prototype demonstrates this workflow: the structure of pet and product information, the AI-based recommendation approach, and the reminder and preventive-care functions are implemented and tested, and the system workflow is documented to show how personalised guidance is produced from the available pet details."
   },
   {
    "id": "S02",
@@ -1354,7 +896,8 @@
     "findingYourApproach": "We would study existing digital health-record and AI-based healthcare approaches, organize patient information into a structured profile, identify suitable AI/ML methods for pattern and risk-factor analysis, develop a working prototype, and test its ability to present useful early-risk insights while maintaining appropriate data-security and privacy considerations.",
     "rules": "- Patient health information must be handled securely and privacy must be protected.\n\n- The system should use appropriate and reliable health-record information for its intended analysis.\n\n- AI-generated insights must complement professional medical diagnosis and must not be presented as a replacement for healthcare professionals.\n\n- Only the available technical resources, data, time, and budget can be used.\n\n- The platform should be accessible and understandable for its intended users.",
     "doneIn90Days": "By the end of 90 days, we will have developed a working prototype of the AI Health Records platform that can organize patient information and demonstrate AI-based analysis of symptoms, medical history, and test results for identifying potential early health-risk patterns. We will also document the system workflow, data structure, AI/ML approach, testing results, limitations, privacy considerations, and potential applications, along with a final prototype demonstrating the feasibility of the proposed healthcare solution."
-   }
+   },
+   "solutionBrief": "AI Health Records is an AI-powered healthcare platform that organises a patient’s health records, symptoms, medical history, and diagnostic test results into a structured digital health profile. Existing digital health-record and AI-based healthcare approaches are studied, and suitable AI and machine-learning methods are selected for pattern and risk-factor analysis. The system then analyses the organised profile to identify patterns and potential risk factors that may indicate early signs of health conditions, making long-term health trends easier to track and supporting more informed, timely clinical decisions. A working prototype demonstrates this early-risk analysis, presents the insights in a form that is accessible and understandable for patients, caregivers, and healthcare professionals, and holds the underlying patient information in a secure digital structure. AI-based insights are offered as a complement to professional medical diagnosis, not as a replacement for it, and the system workflow, data structure, and AI and machine-learning approach are documented alongside the tested prototype."
   },
   {
    "id": "S03",
@@ -1383,7 +926,8 @@
     "findingYourApproach": "We would research existing sustainable packaging materials and select suitable raw materials based on availability, cost, biodegradability, strength, moisture resistance, and food-safety requirements. We would then develop different material formulations, prepare prototypes, and test their basic physical and functional properties to identify a suitable sustainable packaging material.",
     "rules": "- The packaging material must use safe and non-toxic materials suitable for the intended food-packaging application.\n\n- The material should be biodegradable or environmentally sustainable and should minimize plastic waste.\n\n- Food safety and hygiene requirements must not be compromised during material preparation or testing.\n\n- Only the available laboratory equipment, materials, time, and budget can be used.\n\n- The developed material should have sufficient strength and durability for its intended packaging use.\n\n- Materials and processes that could harm people or the environment must not be used.",
     "doneIn90Days": "By the end of 90 days, we will have successfully developed a prototype of a novel sustainable food-packaging material using suitable biodegradable or renewable raw materials. The prototype will be tested for basic properties such as strength, flexibility, water resistance, biodegradability, and suitability for food-packaging applications. We will also document the material composition, preparation process, test results, limitations, and potential applications, along with a final prototype that demonstrates the feasibility of the developed packaging material."
-   }
+   },
+   "solutionBrief": "A novel sustainable food-packaging material is developed from biodegradable or renewable raw materials, including natural fibres, agricultural waste, biopolymers, and other suitable materials. Existing sustainable packaging options are researched first, and raw materials are then selected according to availability, cost, biodegradability, strength, moisture resistance, and food-safety requirements. Different material formulations are prepared in the laboratory, formed into prototypes, and tested for basic physical and functional properties such as strength, flexibility, water resistance, biodegradability, and suitability for food contact, so that a formulation with improved environmental performance and practical packaging properties can be identified. The material composition and preparation process are recorded, the test results are evaluated, and a final prototype is produced to demonstrate that the packaging is feasible for everyday food-packaging use."
   },
   {
    "id": "S04",
@@ -1411,7 +955,8 @@
     "findingYourApproach": "We will develop the EXAM LINK device by integrating fingerprint verification, B-Form image capture, display feedback, and audio assistance into a single ESP32-based terminal. The prototype will be developed and tested module by module before combining the components into one reliable system. The device will then be connected to the software platform through secure Wi-Fi communication for real-time data transfer.",
     "rules": "- Devices must be safe and reliable for examination use.\n\n- Student verification must be accurate and consistent.\n\n- B-Form information must be captured securely.\n\n- Hardware must be compact and easy to operate.\n\n- Devices must support reliable communication with the central system.",
     "doneIn90Days": "Within 90 days, the project will have a functional EXAM LINK prototype integrating the ESP32, fingerprint sensor, camera, display, and speaker, with successful student verification and B-Form capture. The device will communicate reliably with the central system through Wi-Fi and will have a compact, functional enclosure suitable for demonstration and testing."
-   }
+   },
+   "solutionBrief": "EXAM LINK is a software simulation of a dedicated examination-hall terminal that verifies students and captures B-Form details in one compact device, rather than a physical hardware terminal. The virtual terminal is built in a circuit and embedded simulation environment such as Wokwi, Proteus, or Tinkercad, and is centred on a simulated ESP32 controller that integrates a fingerprint sensor for student verification, a camera module for B-Form image capture, a display for operator feedback, and a speaker for audio assistance, together with the supporting electronic components. Each of these functions is developed and tested as a separate simulated module and then combined into a single reliable simulated system. The simulated terminal connects to the EXAM LINK software platform over a simulated Wi-Fi link, so that verified student identity and captured B-Form information can be transferred in real time to the central system. The finished simulation demonstrates fingerprint verification, B-Form capture, and dependable communication, and shows how the terminal would be operated in an examination environment. Building the physical device with its compact enclosure can be considered later as an optional step, guided by the simulation results. Final output: a simulation-based prototype, not a physical hardware build."
   },
   {
    "id": "S05",
@@ -1439,7 +984,8 @@
     "findingYourApproach": "We will develop a centralized platform that connects student verification, B-Form records, attendance, examination details, and user management.\n\nThe system will use a secure backend, database, and APIs to exchange validated information between the EXAM LINK hardware and authorized users.\n\nThe platform will be developed and tested with Student, Faculty, and Examination Department interfaces before integration and deployment.",
     "rules": "Student and examination data must be securely protected.\n\nOnly authorized users should access or modify records.\n\nSystem must prevent duplicate or inconsistent records.\n\nSoftware must support multiple examination halls/devices.\n\nSystem must remain reliable during examination operations.\n\nReal student data and credentials must not be stored in the development repository.",
     "doneIn90Days": "Within 90 days, the project will have a functional EXAM LINK platform with Student, Faculty, and Examination Department interfaces, supported by a centralized database for student, examination, attendance, and B-Form records. The system will securely connect the hardware, server, and database and demonstrate end-to-end verification, attendance monitoring, and basic reporting."
-   }
+   },
+   "solutionBrief": "The EXAM LINK platform is a centralized software system that securely stores, synchronises, and monitors examination records across multiple halls. It brings together student identity and verification data, attendance, USN and B-Form records, examination schedules, and user management in one place, and provides real-time access, validation, reporting, and role-based interfaces for students, faculty, and the Examination Department. A secure backend, database, and APIs exchange validated information between the EXAM LINK hardware devices and authorised users, so that records from more than one examination hall can be connected and kept consistent. Separate Student, Faculty, and Examination Department interfaces are developed and tested, then integrated with the hardware, server, and database. The working platform demonstrates end-to-end student verification, attendance monitoring, and basic reporting from a single, authorised view of examination information."
   },
   {
    "id": "S06",
@@ -1468,7 +1014,8 @@
     "findingYourApproach": "The team will follow a user-centered and iterative approach. The first stage will involve understanding and validating farmer problems through field interaction, stakeholder discussions, and requirement analysis. Based on the collected information, the team will prioritize the most relevant problems and identify features that can provide practical value. The existing Khet prototype will then be improved based on these findings. The development process will include designing the user interface, implementing selected features, testing the prototype with potential users, collecting feedback, identifying usability issues, and making necessary improvements. The overall approach will focus on developing a practical and accessible solution rather than attempting to implement every proposed feature at once.\n\nConstraints *",
     "rules": "- The project must solve a validated agricultural problem focused on farmer needs.\n\n- The platform must be simple and easy to use, even for users with limited digital literacy.\n\n- All agricultural data and recommendations must be accurate and sourced reliably.\n\n- AI‑based suggestions must act only as decision‑support, not guaranteed results.\n\n- User data must be handled responsibly and securely.\n\n- The project must stay feasible within ASIP’s timeline and available resources.\n\n- The work must clearly state it is inspired by Digital Green Foundation, not an official collaboration.\n\nDefinition of Done *\n\nWhat does looks like in 90 days:\n\n At the end of the initial 90-day ASIP period, the project should have a validated understanding of the selected farmer problem and clearly documented user requirements obtained through interaction with relevant stakeholders. The existing Khet prototype should be improved into a functional, mobile-friendly agricultural platform based on these findings. The prototype should demonstrate selected core features such as crop recommendation, crop and soil suitability information, weather-related information, agricultural guidance, and basic market information, with additional features included according to priority and feasibility. The platform should provide appropriate language accessibility for the selected target users and should undergo user testing to collect practical feedback. The team should document the testing results, limitations, improvements made, and future development requirements, and should be able to demonstrate the working prototype to faculty and ASIP stakeholders.\n\nTeam Details\n\n Team Name : TEAM CRYPTX Team Code : OwnPS_07\n\n Team Leader Name : R Likhith\n\n Team Leader USN : 1AT25CD058\n\nG. Team Member Details\n\n Please provide the complete team member details.\n\n+====================+=================+======================+===========================+\n\n Note: Please ensure that the problem statement, scope, constraints and definition of done are specific and clear before submitting. The information provided here will be used to create/update the problem statement on the ASIP Portal.",
     "doneIn90Days": "At the end of the initial 90-day ASIP period, the project should have a validated understanding of the selected farmer problem and clearly documented user requirements obtained through interaction with relevant stakeholders. The existing Khet prototype should be improved into a functional, mobile-friendly agricultural platform based on these findings. The prototype should demonstrate selected core features such as crop recommendation, crop and soil suitability information, weather-related information, agricultural guidance, and basic market information, with additional features included according to priority and feasibility. The platform should provide appropriate language accessibility for the selected target users and should undergo user testing to collect practical feedback. The team should document the testing results, limitations, improvements made, and future development requirements, and should be able to demonstrate the working prototype to faculty and ASIP stakeholders."
-   }
+   },
+   "solutionBrief": "The solution is a farmer-centric digital platform, developed by extending the existing Khet prototype, that brings agricultural support services together in one simple, mobile-friendly place. The platform is shaped around validated farmer requirements gathered through field interaction, stakeholder discussions, and requirement analysis, including knowledge from a GKVK field visit, publicly available agricultural information, and user feedback. Selected core features are then designed and implemented, including crop recommendation, crop and soil suitability information, weather-related updates, agricultural guidance, and basic market information, with further functions such as disease-identification support and multilingual access included according to priority and feasibility. The user interface is designed to be practical and easy to use, the selected features are built and tested with potential users, feedback is collected, usability issues are identified, and the prototype is improved accordingly. The result is a working, mobile-friendly agricultural platform that helps farmers obtain timely, relevant guidance from a single accessible system."
   },
   {
    "id": "S07",
@@ -1495,7 +1042,8 @@
     "findingYourApproach": "The team will first understand the challenges faced by online sellers while managing multiple marketplaces. We will design and develop the seller desk frontend with a simple and user-friendly interface for managing products, inventory, orders and customer queries. During the project, the team will also learn and apply full-stack development, including frontend, backend, database management and API integration. The initial prototype will focus on the frontend, with backend and marketplace API integration planned as the project progresses.",
     "rules": "- The prototype must have a simple and user-friendly interface.\n\n- Platform logos and branding should be used appropriately.\n\n- No unauthorized access to e-commerce platforms.\n\n- Actual platform integration will depend on official API access and approval.\n\n- The initial project will focus on frontend functionality and demonstration.",
     "doneIn90Days": "A complete, responsive and interactive frontend prototype of Sync Seller will be developed to demonstrate how online sellers can manage multiple e-commerce activities from one dashboard. The prototype should demonstrate: - Product management - Platform selection - Inventory management - Order management - Customer message/inbox interface - Synchronization status - Responsive desktop and mobile design - Smooth navigation between all major sections"
-   }
+   },
+   "solutionBrief": "Sync Seller is a centralized seller dashboard that lets small and individual online sellers manage their e-commerce activity through one simple interface. The solution is built as a complete, responsive, and interactive frontend prototype that includes seller login and signup, a central dashboard, product management with add, edit, and delete functions, platform selection, inventory management, order management, a customer-message or inbox view, and a synchronisation-status display. Interactive navigation links these sections, and the layout is designed to work on both desktop and mobile screens. The interface is kept simple and easy to use so that a seller can handle products, stock, orders, and customer queries from a single seller desk. This frontend prototype demonstrates how selling across multiple marketplaces can be organised and monitored in one place."
   },
   {
    "id": "S08",
@@ -1524,7 +1072,8 @@
     "findingYourApproach": "The application will be divided into independent modules.\n\nA Food Provider Module will allow restaurants, canteens, hotels, supermarkets, and event organizers to enter available food, quantity, preparation time, and estimated safe-consumption period.\n\nAn AI Demand Prediction Module will analyse historical consumption patterns and predict approximate future food requirements, helping providers reduce overproduction.\n\nA Surplus Detection Module will identify food that is likely to remain unused based on available quantity, predicted demand, and time remaining.\n\nA Smart Matching Module will match available surplus food with suitable nearby NGOs or distribution partners based on food quantity, food category, location, and urgency.\n\nA Volunteer Coordination Module can generate pickup tasks and prioritize food based on remaining safe-consumption time.\n\nA Food Safety Module will record preparation time, storage conditions entered by the user, and recommended action status. The system will flag entries requiring human verification rather than independently declaring food safe.\n\nAn Analytics Dashboard will display estimated food saved, quantity redistributed, number of donation events, estimated waste prevented, and participating organizations.\n\nFinally, a PDF Report Module will generate downloadable reports containing donation, collection, redistribution, and impact information.",
     "rules": "○ Software-First Architecture\n\nThe initial prototype must be developed primarily as a software system. Physical sensors, smart packaging, or specialized hardware are not mandatory for the first version.\n\n○ Low-Compute Optimization\n\nThe system must be optimized to operate on standard consumer laptops. Heavy deep-learning models requiring dedicated GPUs should not be necessary for the prototype.\n\n○ Privacy and Responsible Data Handling\n\nThe system should avoid collecting unnecessary personal information about food recipients. Sensitive information should not be exposed through the public dashboard.\n\n○ Food-Safety Limitation\n\nThe application must not independently certify food as safe for human consumption. It can record user-provided information, calculate time-based indicators, and flag food for verification by responsible personnel.\n\n○ Simulation-Based Validation\n\nDuring the prototype stage, testing can be performed using synthetic datasets representing food quantities, demand, locations, preparation times, and donation requests.\n\n○ Human Verification\n\nFinal decisions regarding food safety, collection, and distribution should remain with authorized food providers, NGOs, volunteers, or responsible personnel.",
     "doneIn90Days": "During the initial 90-day phase, the project will focus on developing technical understanding, defining the food-management workflow, preparing datasets, and creating independent working modules. By Day 90, the project will achieve successful milestone completion when the team has: Completed technical self-study of Python, Pandas, NumPy, Scikit-Learn, Streamlit, and FPDF2. Created a synthetic food-waste and demand dataset. Developed a working food-inventory management module. Developed an AI/ML-based demand prediction prototype. Developed a surplus-food detection algorithm. Created a food donation matching system. Developed a location-based pickup/redistribution workflow using simulated locations. Created a basic volunteer coordination module. Implemented a food-safety information and verification workflow. Created a Streamlit dashboard showing food availability, surplus, donations, and impact."
-   }
+   },
+   "solutionBrief": "An AI-powered food-waste management and surplus-food redistribution system is built as a software platform in Python, using Streamlit, Pandas, NumPy, Scikit-Learn, SQLite, FPDF2, and OpenStreetMap-based location data. A Food Provider module lets restaurants, canteens, hotels, supermarkets, and event organisers enter available food, quantity, preparation time, and the estimated safe-consumption period. An AI Demand Prediction module analyses historical consumption patterns and estimates future food requirements. A Surplus Detection module identifies food likely to remain unused from the available quantity, predicted demand, and time remaining. A Smart Matching module pairs that surplus with a nearby NGO or distribution partner by quantity, food category, location, and urgency, while a Volunteer Coordination module generates pickup tasks and prioritises food by remaining safe-consumption time. A Food Safety module records preparation time, user-entered storage conditions, and recommended action status, and flags entries for human verification rather than declaring food safe on its own. An analytics dashboard shows estimated food saved, quantity redistributed, donation events, waste prevented, and participating organisations, and a PDF report module produces downloadable records of donation, collection, redistribution, and impact. The end-to-end workflow is tested with synthetic inventory and demand data."
   },
   {
    "id": "S09",
@@ -1552,7 +1101,8 @@
     "findingYourApproach": "We will split the application into independent code modules. A background loop creates a moving target coordinate list. A security script measures its speed; if it teleports too fast, a cyber alarm triggers. Safe coordinates pass to a simple curve-fitting machine learning function to forecast the next 5 movement points. A separate tab uses circle geometry to intersect radio tower reports, and a PDF writer converts the text tables into a downloadable summary document.",
     "rules": "100% Python-Based Architecture:\n\nThe entire platform must be coded exclusively in Python. The use of external web languages like HTML, CSS, or JavaScript is restricted to ensure smooth code integration across all team modules.\n\n○ Low-Compute CPU Optimization:\n\nThe system must be optimized to run efficiently on standard consumer laptops. It is restricted from using heavy deep-learning networks that require specialized hardware or dedicated graphics cards (GPUs).\n\n○ Air-Gapped Offline Operation:\n\nIn compliance with military security protocols, the application must function completely offline. It cannot rely on active internet connections, cloud databases, or external mapping APIs.\n\n○ Simulation-Based Validation:\n\nThe project is strictly software-defined. System testing and evaluation trials will be conducted entirely through an internal synthetic data generator, removing any requirement for physical hardware or real drone assets.",
     "doneIn90Days": "During the initial 90-day phase of this multi-semester project, the core focus is on foundational competence training, data protocol definition, and isolated component prototyping. By Day 90, the project will achieve successful milestone completion when all team members complete technical self-study modules across their respective Python frameworks (Streamlit, Pandas, NumPy, Scikit-Learn, and FPDF2). Concurrently, the team will deliver functioning, independent backend code scripts verified via terminal compilation. These artifacts will include a background telemetry pipeline that structures simulated spatial coordinates at precise time intervals, an automated mathematical validation loop that flags anomalous velocity thresholds for the cybersecurity layer, a localized regression script that outputs single-step predictive trajectories, and a static web-based interface wireframe establishing the core dashboard layout"
-   }
+   },
+   "solutionBrief": "An automated air-defense monitoring console is built as a Python software application that receives a stream of moving latitude and longitude coordinates and maps them for operators. A background telemetry pipeline generates a simulated stream of moving target coordinates at precise time intervals. A cybersecurity module then measures the target’s speed and triggers a cyber alarm if the coordinates teleport too fast, flagging anomalous velocity thresholds as possible GPS spoofing. Coordinates that pass this check are sent to a simple curve-fitting machine-learning function, using localized regression, which forecasts the next five movement points of a curving or zig-zag trajectory. A separate tab uses circle geometry to intersect radio-tower reports for signal localization, and a PDF writer turns the text tables into a downloadable summary document. The console is assembled from independent modules — the telemetry pipeline, the velocity-validation loop, the predictive trajectory script, and a Streamlit dashboard wireframe — and is developed with open-source libraries including Streamlit, Pandas, NumPy, Scikit-Learn, and FPDF2."
   },
   {
    "id": "S10",
@@ -1609,7 +1159,8 @@
     "findingYourApproach": "This project aims to address this gap by designing a smart, portable, weatherproof newspaper carrier system with automatic rain detection and motorized protection, built specifically for use on bicycles and scooters, and priced within reach of the distributor community it serves.",
     "rules": "The device must be lightweight and compact enough to mount on a standard bicycle or scooter without affecting the rider's balance or visibility. It must be priced within reach of a low-margin distributor's income, operate reliably in low-light, early-morning conditions, and be quick and simple to deploy without slowing down the delivery route.",
     "doneIn90Days": "A working prototype of the Rain Guard carrier, mounted on a bicycle or scooter, that automatically detects rain and deploys motorized weatherproof protection over a bundle of 50 to 80 newspapers. The prototype will have been field-tested with a small group of real distributors, refined based on their feedback, and validated as affordable and practical enough for everyday use on delivery routes."
-   }
+   },
+   "solutionBrief": "Rain Guard is a software simulation of a smart, portable, weatherproof newspaper carrier for use on bicycles and scooters, rather than a physical carrier. In a modelling environment such as Tinkercad or Wokwi for the electronics, a 3D simulation tool, or a Python-based model, the virtual system combines a simulated rain sensor, a small motor or actuator, a waterproof cover, and a mounting frame, so that rainfall is detected automatically and motorised protection is deployed over a virtual bundle of 50 to 80 newspapers. The simulated carrier is designed to stay lightweight and compact enough to mount on a standard bicycle or scooter, and it is tested under simulated rain, wind, and low-light early-morning conditions. The simulation measures how quickly and simply the cover deploys, so that the design can be checked for not slowing down a delivery route. Feedback from local newspaper distributors can be gathered by showing them the simulation, and the model can be refined from their comments to judge whether the design would be practical for everyday use on delivery routes. Building the physical carrier and mounting it on a bicycle or scooter can be considered later as an optional step, guided by the simulation results. Final output: a simulation-based prototype, not a physical hardware build."
   },
   {
    "id": "S12",
@@ -1637,7 +1188,8 @@
     "findingYourApproach": "We plan on building this by following this approach:",
     "rules": "The robot will follow all three laws of robotics as per Isaac Asimov.\n\nWe will not build anything that will cause harm to society or any personnel.\n\nWe will get medical approval before deployment.",
     "doneIn90Days": "After 90 days of dedicated work, we will have a base model with one arm that is mobile enough to hold and press a syringe without extra movement"
-   }
+   },
+   "solutionBrief": "The solution is a software simulation of a human-like Medicare robot for the nursing and caretaking of patients, with a particular focus on basic healthcare diagnostics and treatment, rather than a physical robot. The robot is designed as an automated system that can perform nursing tasks, and the first working form is a simulated mobile base model with one arm that can hold and press a syringe without extra movement. Instead of building the body with Arduino-based controllers, 3D-printed parts, and wheels, the robot is modelled in a robotics simulation environment such as Gazebo with ROS, Webots, or Tinkercad, and its control logic is programmed using tools such as Python, VS Code, and AI platforms. The work proceeds through research and development, simulation modelling, testing and fixing, and then validation: the simulated arm-and-mobility model is run through syringe-handling tasks, and errors are corrected before any later physical build or introduction into a hospital setting. The completed simulation demonstrates controlled syringe handling as the first nursing function of the caretaking robot. Building the physical robot can be considered later as an optional step, guided by the simulation results. Final output: a simulation-based prototype, not a physical hardware build."
   },
   {
    "id": "S13",
@@ -1695,7 +1247,8 @@
     "findingYourApproach": "1. Train a lightweight multi-task 2D CNN model to perform simultaneous road terrain classification and hazard boundary detection.\n\n2. Build a parameterized Processing Element (PE) systolic array and on-chip line buffer in RTL/HLS to accelerate 2D convolutions with minimal memory overhead.\n\n3. Implement a programmable layer scheduler so the accelerator can run arbitrary CNN layer sizes, strides, and skip connections.\n\n4. Develop a vehicle-profile decision engine that compares detected road surface traction and path limits against selected vehicle types (2-wheeler, 3-wheeler, sedan, delivery van, SUV) to output real-time Safe, Caution, or No-Go warnings.",
     "rules": "1. 100% Offline Operation: Complete vision processing, terrain classification, and vehicle feasibility evaluation must run strictly on-device without internet or cloud communication.\n\n2. Power Cap: Total accelerator hardware power dissipation must stay under 3.0 Watts.\n\n3. Real-Time Performance: Total frame latency must not exceed 30 ms ( ≥ 30 FPS) to alert the driver before entering impassable terrain.\n\n4. Accuracy Retention: Hardware quantization (INT8/FP16/FP8) must maintain accuracy within 2% of the original floating-point model.",
     "doneIn90Days": "In 90 days, the team will develop, train, and quantize a multi-task CNN model that classifies road terrains (tar, gravel, mud, water) and detects hazards with over 85% accuracy. A vehicle-matching rule engine will be completed in Python to generate real-time Safe, Caution, or No-Go alerts for different vehicle types. In hardware, a parameterized 2D convolution core will be designed and validated in software simulation (Vivado HLS/xsim) using test vectors exported from the trained model. This delivers a verified AI pipeline and simulation-ready accelerator architecture, establishing the complete foundation for future FPGA board deployment."
-   }
+   },
+   "solutionBrief": "A low-power FPGA hardware accelerator for offline road-hazard detection is delivered as an RTL simulation and software model of the accelerator design, rather than as a physical FPGA board implementation. A multi-task 2D CNN is trained on road-surface and pothole or hazard bounding-box datasets to detect road hazards, classify surface types as tar, gravel, mud, or water, and perform terrain classification and hazard-boundary detection at the same time, and the model is quantized for low-power use. The accelerator architecture, with a parameterized processing-element systolic array and an on-chip line buffer built in RTL or HLS, using on-chip block RAM and DSP slices, and a programmable layer scheduler that supports different CNN layer sizes, strides, and skip connections, is verified in Vivado simulation (xsim) or Vivado HLS with test vectors from the trained model. The simulation checks that the accelerator's outputs match the trained model and can be used to estimate latency, throughput, and power for an AMD/Xilinx FPGA target from the simulation and synthesis reports. A vehicle-profile decision engine, implemented as a Python rule engine, compares the detected surface traction and path limits with selected vehicle types — two-wheeler, three-wheeler, sedan, delivery van, and SUV — and issues a Safe, Caution, or No-Go warning on sample road images or video. Deploying the design on a physical FPGA development board can be considered later as an optional step, guided by the simulation results. Final output: a simulation-based prototype, not a physical hardware build."
   },
   {
    "id": "S15",
@@ -1724,7 +1277,8 @@
     "findingYourApproach": "Collect sensor data, learn normal patterns, detect unusual behaviour and send simple alerts to users. The prototype will be tested using controlled real-world scenarios.",
     "rules": "- Low-cost and easily available components\n\n- Simple for non-technical users\n\n- Safe and non-invasive testing\n\n- Protect user data\n\n- Must be achievable within the proposed project tenure\n\n- Must demonstrate measurable results",
     "doneIn90Days": "What does it look like by the end of the project? A working prototype that collects sensor data, learns normal patterns, detects selected abnormal conditions and sends alerts through a dashboard/app. The system will demonstrate at least 3 abnormal scenarios and document its testing results."
-   }
+   },
+   "solutionBrief": "The solution is a software simulation of a low-cost smart monitoring system that learns what is normal in a place and detects unusual activities or problems automatically, rather than a physical sensor device. Instead of installing hardware, a simulated multi-sensor environment, built in a tool such as Wokwi, Proteus, or a Python-based model, generates readings for several parameters covering resources and infrastructure such as water systems, electricity, and environmental conditions, and a simulated embedded system and communication module pass these readings to a database. An anomaly-detection model learns the normal patterns in the simulated data, and once those patterns have been learned, a sudden change in behaviour is identified as an anomaly, rather than relying on a single sensor or only on fixed threshold values. A simple web or mobile dashboard shows the simulated sensor readings and sends an alert to users when an anomaly is detected. The simulated prototype collects the generated sensor data, learns normal patterns, detects selected abnormal conditions, and is tested with simulated scenarios that include at least three abnormal situations, with the testing results documented. Installing physical sensors can be considered later as an optional step, guided by the simulation results. Final output: a simulation-based prototype, not a physical hardware build."
   }
  ]
 }
