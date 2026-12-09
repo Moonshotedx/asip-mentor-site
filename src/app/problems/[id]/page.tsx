@@ -43,10 +43,10 @@ export default async function ProblemPage({ params }: Props) {
 
   const cluster = clusterByKey[p.cluster];
   const sections = sectionsFor(p);
-  const solutions = p.solutions?.length ? p.solutions : undefined;
+  const solutionBrief = p.solutionBrief?.trim() ? p.solutionBrief : undefined;
   const index = [
     ...sections.map((s) => ({ slug: SECTION_SLUGS[s.key], label: SECTION_LABELS[s.key] })),
-    ...(solutions ? [{ slug: SOLUTIONS_SECTION.slug, label: SOLUTIONS_SECTION.label }] : []),
+    ...(solutionBrief ? [{ slug: SOLUTIONS_SECTION.slug, label: SOLUTIONS_SECTION.label }] : []),
   ];
   const { prev, next } = clusterNeighbours(p.id);
   const position = problemsByCluster[p.cluster].findIndex((x) => x.id === p.id) + 1;
@@ -165,7 +165,7 @@ export default async function ProblemPage({ params }: Props) {
             );
           })}
 
-          {solutions ? (
+          {solutionBrief ? (
             <section
               id={SOLUTIONS_SECTION.slug}
               aria-labelledby={`${SOLUTIONS_SECTION.slug}-h`}
@@ -184,18 +184,7 @@ export default async function ProblemPage({ params }: Props) {
                   #
                 </a>
               </h2>
-              <p className="mt-3 text-sm text-muted">{SOLUTIONS_SECTION.intro}</p>
-              <div className="mt-6 space-y-6">
-                {solutions.map((sol) => (
-                  <div key={sol.n}>
-                    <h3 className="text-base font-semibold tracking-[-0.01em] text-ink">
-                      Solution {sol.n}
-                    </h3>
-                    <p className="mt-1.5 font-semibold text-ink">{sol.title}</p>
-                    <p className="prose-brief mt-2">{sol.summary}</p>
-                  </div>
-                ))}
-              </div>
+              <RichText text={solutionBrief} className="prose-brief mt-3" />
             </section>
           ) : null}
         </article>

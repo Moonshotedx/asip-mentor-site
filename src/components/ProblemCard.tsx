@@ -9,11 +9,11 @@ import { ShortlistButton } from "./ShortlistButton";
 /**
  * The card is the three-minute unit: everything a mentor needs to decide
  * "could I mentor this?" without opening the brief. The whole card is a link
- * (stretched anchor). The shortlist toggle and the solutions link sit above
+ * (stretched anchor). The shortlist toggle and the solution link sit above
  * that anchor as siblings, so they are not nested inside it.
  */
 export function ProblemCard({ problem: p, match, index = 0 }: { problem: Problem; match?: MatchKind; index?: number }) {
-  const showSolutions = p.source === "partner" && (p.solutions?.length ?? 0) > 0;
+  const showSolutions = Boolean(p.solutionBrief?.trim());
   return (
     <article
       data-cluster={p.cluster}
